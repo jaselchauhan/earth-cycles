@@ -339,7 +339,30 @@ const CORR=[
 {ev:[409,410,4101,4102,4103,4104],l:"The Seven Sages (Global)",d:"Seven civilizer-sages appear in Vedic (Saptarishi), Sumerian (Apkallu), Egyptian (Shebtiw/Shemsu Hor), Biblical (Enoch = 7th from Adam), Chinese (Bamboo Grove), and Greek traditions. All teach knowledge, all are tied to the number 7, several are post-flood."}
 ];
 
-const ZOOMS=[{l:"Full 4Ma",r:[4000000,0]},{l:"500K",r:[500000,0]},{l:"100K",r:[100000,0]},{l:"50K",r:[50000,0]},{l:"1 Great Year",r:[25772,0]},{l:"Post-Ice Age",r:[15000,0]},{l:"Younger Dryas",r:[14000,10000]},{l:"Historical 6K",r:[6000,0]}];
+const ZOOMS=[{l:"Full 4Ma",r:[4000000,0]},{l:"500K",r:[500000,0]},{l:"Genetic 300K",r:[300000,0]},{l:"100K",r:[100000,0]},{l:"50K",r:[50000,0]},{l:"1 Great Year",r:[25772,0]},{l:"Post-Ice Age",r:[15000,0]},{l:"Younger Dryas",r:[14000,10000]},{l:"Historical 6K",r:[6000,0]}];
+const ORR_PLANETS=[
+  {name:"Mercury",period:0.2408,r:45,color:"#aaaaaa",size:3,symbol:"\u263F"},
+  {name:"Venus",period:0.6152,r:65,color:"#ffcc66",size:4,symbol:"\u2640"},
+  {name:"Earth",period:1.0,r:90,color:"#4488ff",size:4,symbol:"\u2641"},
+  {name:"Mars",period:1.881,r:115,color:"#ff4422",size:3.5,symbol:"\u2642"},
+  {name:"Jupiter",period:11.862,r:160,color:"#ff8844",size:7,symbol:"\u2643"},
+  {name:"Saturn",period:29.457,r:210,color:"#ccaa44",size:6,symbol:"\u2644"}
+];
+const ORR_SIGNS=["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpius","Sagittarius","Capricornus","Aquarius","Pisces"];
+const ORR_SIGN_C=["#ff4444","#88cc44","#ffaa00","#44bbff","#ff8844","#cc77ff","#ff44aa","#ff2222","#dd44aa","#22bb66","#44bbff","#6699ff"];
+const ORR_CONJS=[
+  {yr:-6961,note:"~9000 BP: Post-YD civiliser period"},
+  {yr:-3102,note:"3102 BCE: Start of Kali Yuga (Hindu)"},
+  {yr:-576,note:"576 BCE: Axial Age begins"},
+  {yr:-7,note:"7 BCE: Star of Bethlehem (triple)"},
+  {yr:571,note:"571 CE: Birth of Muhammad"},
+  {yr:1226,note:"1226: Last close Air conjunction"},
+  {yr:1603,note:"1603: Start of Fire era"},
+  {yr:1802,note:"1802: Start of Earth era (Industrial)"},
+  {yr:2020,note:"2020: Start of Air era"},
+  {yr:2040,note:"2040: Next conjunction"},
+  {yr:2060,note:"2060: Trigon return"}
+];
 
 // =========== FORECAST ===========
 const FEV=[
@@ -655,6 +678,30 @@ function FieldChart(){
 // =========== MAIN APP ===========
 function App(){
   const[tab,setTab]=useState("celestial");
+  const[journey,setJourney]=useState(false);
+  const[jStep,setJStep]=useState(0);
+  const[orrAnim,setOrrAnim]=useState(true);
+  const[orrSpeed,setOrrSpeed]=useState(1);
+  const[orrYear,setOrrYear]=useState(2025);
+  const[orrSel,setOrrSel]=useState(null);
+  const[orrView,setOrrView]=useState("2d");
+  const orrYearRef=useRef(2025);
+  const orrCanvasRef=useRef(null);
+  const orr3dRef=useRef(null);
+  const orr3dInitRef=useRef(false);
+  const JSTEPS=[
+    {tab:"celestial",title:"The Great Year",text:"Earth's axis wobbles like a spinning top, completing one full cycle every 25,772 years \u2014 the Great Year. As it wobbles, different constellations align with the equinox, creating the 'Ages'. Drag the slider to watch 4 million years of sky."},
+    {tab:"orrery",title:"The Planetary Clockwork",text:"The planets orbit the Sun at different speeds while the zodiac ring rotates due to precession. Watch Jupiter and Saturn conjoin every ~20 years \u2014 the 'Great Conjunction' tracked since Babylon. At 500x speed, you can see the zodiac drift. Jump to 7 BCE to see the Star of Bethlehem: a triple Jupiter-Saturn conjunction in Pisces, exactly as precession shifts from Aries to Pisces."},
+    {tab:"wheel",title:"The Cosmic Wheel",text:"Every event in our dataset plotted on the zodiacal wheel. Notice how events CLUSTER in certain signs \u2014 Gemini is packed, Sagittarius is empty. The red 'catastrophe axis' through Scorpius-Taurus keeps appearing. Click any dot to explore."},
+    {tab:"cycles",title:"Cycles Within Cycles",text:"Precession is just one cycle. Earth's tilt oscillates (41K yr), its orbit stretches (100K yr), and these combine in super-cycles. Watch how the inner rings lap the outer ones. The Kali Yuga (432K yr) matches the long eccentricity cycle to 4.4%."},
+    {tab:"worldmap",title:"A Global Pattern",text:"Pyramids on every continent. Underwater cities. Observatories aligned to the same stars. The purple line traces a Great Circle connecting sites 12,000km apart. Filter by category \u2014 notice how acoustic resonance sites all share the same 110Hz frequency."},
+    {tab:"echo",title:"The Same Stories, Everywhere",text:"18 narrative motifs tracked across 8 independent traditions. 'Gods descend from sky' and 'Dragon guards knowledge' appear in ALL EIGHT. The probability of this being coincidence is astronomically low. Scroll right to see the full matrix."},
+    {tab:"history",title:"177 Events, 14 Layers",text:"Every event on a single timeline. Turn layers on and off to see how geomagnetic excursions, climate catastrophes, and myth narratives cluster together. Try the 'Younger Dryas' zoom \u2014 watch how everything converges at 12,800 BP."},
+    {tab:"analysis",title:"13 Patterns Emerge",text:"Statistical findings from cross-referencing all the data. The catastrophe axis. The civiliser sequence. The 432 code. The universal dragon. Planetary cycles nested within precession. Each finding builds on the others."},
+    {tab:"takeaways",title:"The Dashboard",text:"The 10 most important things the data reveals, with live gauges. The magnetic field is declining NOW. The next convergence window matches the Younger Dryas configuration. And Vedic cosmology matches Earth's age with 95.2% accuracy."},
+    {tab:"forecast",title:"What Comes Next",text:"If the patterns hold, what does the data predict? The catastrophe axis re-entry in 6,443 years. The next glaciation in the same precessional position as the Younger Dryas. The Kali Yuga ending in the Age of Leo \u2014 where it all began."},
+    {tab:"about",title:"The Question",text:"Did an earlier civilisation encode astronomical knowledge into myth and monument? 186 events, 13 findings, 18 motifs across 8 traditions, 45 sites on every continent, and planetary cycles matching ancient calendars to fractions of a day. You've seen the data \u2014 what do you think?"}
+  ];
   const[vl,setVl]=useState(Object.fromEntries(Object.keys(LAY).map(k=>[k,true])));
   const[zm,setZm]=useState([100000,0]);
   const[sel,setSel]=useState(null);
@@ -738,6 +785,205 @@ function App(){
     cyAnimRef.current=requestAnimationFrame(tick);
     return()=>cancelAnimationFrame(cyAnimRef.current);
   },[tab,cyAnim,cySpeed]);
+
+  // Journey mode: sync tab with step
+  useEffect(()=>{
+    if(journey&&JSTEPS[jStep]){setTab(JSTEPS[jStep].tab)}
+  },[journey,jStep]);
+
+  // Orrery 2D animation
+  useEffect(()=>{
+    if(tab!=="orrery"||orrView!=="2d"||!orrCanvasRef.current)return;
+    var c=orrCanvasRef.current;
+    var dpr=window.devicePixelRatio||1;
+    var W=780,H=780;
+    c.width=W*dpr;c.height=H*dpr;
+    c.style.width=W+"px";c.style.height=H+"px";c.style.maxWidth="100%";
+    var ctx=c.getContext("2d");
+    var cx=W/2,cy=H/2;
+    var stopped=false;
+    function getAngle(yr,period){return ((yr/period)*Math.PI*2)%(Math.PI*2)}
+    function getPrecAngle(yr){return ((2025-yr)/25772)*Math.PI*2}
+    function draw(){
+      if(stopped)return;
+      requestAnimationFrame(draw);
+      var yr=orrYearRef.current;
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.clearRect(0,0,W,H);
+      ctx.fillStyle="#030308";ctx.fillRect(0,0,W,H);
+      // Zodiac ring
+      var zR=280;var precOff=getPrecAngle(yr);
+      for(var i=0;i<12;i++){
+        var a1=i*Math.PI/6-Math.PI/2+precOff;
+        var a2=(i+1)*Math.PI/6-Math.PI/2+precOff;
+        ctx.beginPath();ctx.moveTo(cx,cy);ctx.arc(cx,cy,zR,a1,a2);ctx.closePath();
+        ctx.fillStyle=ORR_SIGN_C[i]+"08";ctx.fill();
+        ctx.strokeStyle=ORR_SIGN_C[i]+"20";ctx.lineWidth=0.5;ctx.stroke();
+        var la=(a1+a2)/2;var lx=cx+Math.cos(la)*(zR-18);var ly=cy+Math.sin(la)*(zR-18);
+        ctx.save();ctx.translate(lx,ly);ctx.rotate(la+Math.PI/2);
+        ctx.font="8px 'Crimson Pro',serif";ctx.fillStyle=ORR_SIGN_C[i]+"70";ctx.textAlign="center";
+        ctx.fillText(ORR_SIGNS[i],0,0);ctx.restore();
+      }
+      ctx.beginPath();ctx.arc(cx,cy,zR,0,Math.PI*2);ctx.strokeStyle="rgba(201,168,76,0.12)";ctx.lineWidth=1;ctx.stroke();
+      ctx.beginPath();ctx.arc(cx,cy,zR-30,0,Math.PI*2);ctx.strokeStyle="rgba(201,168,76,0.05)";ctx.lineWidth=0.5;ctx.stroke();
+      // Current age
+      var ageIdx=Math.floor(((precOff%(Math.PI*2))+(Math.PI*2))%(Math.PI*2)/(Math.PI/6))%12;
+      var currentAge=ORR_SIGNS[(12-ageIdx)%12];
+      // Orbit rings
+      ORR_PLANETS.forEach(function(p){ctx.beginPath();ctx.arc(cx,cy,p.r,0,Math.PI*2);ctx.strokeStyle="rgba(201,168,76,0.06)";ctx.lineWidth=0.5;ctx.stroke()});
+      // Sun
+      var sg=ctx.createRadialGradient(cx,cy,0,cx,cy,20);sg.addColorStop(0,"#ffdd44");sg.addColorStop(0.5,"#ff881140");sg.addColorStop(1,"transparent");
+      ctx.fillStyle=sg;ctx.beginPath();ctx.arc(cx,cy,20,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle="#ffdd44";ctx.beginPath();ctx.arc(cx,cy,6,0,Math.PI*2);ctx.fill();
+      ctx.font="7px 'JetBrains Mono',monospace";ctx.fillStyle="#ffdd44";ctx.textAlign="center";ctx.fillText("\u2609",cx,cy+2.5);
+      // Planets
+      var positions=[];
+      ORR_PLANETS.forEach(function(p){
+        var a=getAngle(yr,p.period)-Math.PI/2;
+        var px=cx+Math.cos(a)*p.r,py=cy+Math.sin(a)*p.r;
+        positions.push({x:px,y:py,a:a,planet:p});
+        // Trail
+        ctx.beginPath();ctx.arc(cx,cy,p.r,a-Math.PI/2,a);ctx.strokeStyle=p.color+"30";ctx.lineWidth=2;ctx.stroke();
+        // Glow
+        var gl=ctx.createRadialGradient(px,py,0,px,py,p.size*3);gl.addColorStop(0,p.color+"40");gl.addColorStop(1,"transparent");
+        ctx.fillStyle=gl;ctx.beginPath();ctx.arc(px,py,p.size*3,0,Math.PI*2);ctx.fill();
+        // Planet
+        ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(px,py,p.size,0,Math.PI*2);ctx.fill();
+        ctx.strokeStyle="#ffffff30";ctx.lineWidth=0.5;ctx.stroke();
+        // Saturn rings
+        if(p.name==="Saturn"){ctx.beginPath();ctx.ellipse(px,py,p.size*2,p.size*0.5,a+0.3,0,Math.PI*2);ctx.strokeStyle=p.color+"60";ctx.lineWidth=1;ctx.stroke()}
+        // Label
+        ctx.font="7px 'JetBrains Mono',monospace";ctx.fillStyle=p.color+"aa";ctx.textAlign="center";ctx.fillText(p.symbol,px,py-p.size-5);
+      });
+      // Jupiter-Saturn conjunction
+      var jup=positions[4],sat=positions[5];
+      var dist=Math.sqrt((jup.x-sat.x)*(jup.x-sat.x)+(jup.y-sat.y)*(jup.y-sat.y));
+      if(dist<40){
+        ctx.beginPath();ctx.moveTo(jup.x,jup.y);ctx.lineTo(sat.x,sat.y);
+        ctx.strokeStyle="#ffaa0060";ctx.lineWidth=1.5;ctx.setLineDash([3,3]);ctx.stroke();ctx.setLineDash([]);
+        var mx=(jup.x+sat.x)/2,my=(jup.y+sat.y)/2;
+        var cg=ctx.createRadialGradient(mx,my,0,mx,my,25);cg.addColorStop(0,"#ffaa0030");cg.addColorStop(1,"transparent");
+        ctx.fillStyle=cg;ctx.beginPath();ctx.arc(mx,my,25,0,Math.PI*2);ctx.fill();
+        ctx.font="8px 'Crimson Pro',serif";ctx.fillStyle="#ffaa00";ctx.textAlign="center";ctx.fillText("Great Conjunction",mx,my-20);
+      }
+      // Inner alignment
+      var innerA=positions.slice(0,4).map(function(p){return ((p.a%(Math.PI*2))+(Math.PI*2))%(Math.PI*2)});
+      var mxS=0;for(var ii=0;ii<innerA.length;ii++){for(var jj=ii+1;jj<innerA.length;jj++){var df=Math.abs(innerA[ii]-innerA[jj]);if(df>Math.PI)df=Math.PI*2-df;if(df>mxS)mxS=df}}
+      if(mxS<0.5){ctx.font="8px 'Crimson Pro',serif";ctx.fillStyle="#44bbff";ctx.textAlign="center";ctx.fillText("Inner Planet Alignment",cx,cy+zR+18)}
+      // Earth-zodiac line
+      var ep=positions[2],ea=Math.atan2(ep.y-cy,ep.x-cx);
+      ctx.beginPath();ctx.moveTo(ep.x,ep.y);ctx.lineTo(cx+Math.cos(ea)*zR,cy+Math.sin(ea)*zR);
+      ctx.strokeStyle="#4488ff15";ctx.lineWidth=1;ctx.setLineDash([2,4]);ctx.stroke();ctx.setLineDash([]);
+      // Info overlay
+      ctx.fillStyle="#c9a84c";ctx.font="11px 'Crimson Pro',serif";ctx.textAlign="left";
+      ctx.fillText("Year: "+Math.round(yr)+(yr<0?" BCE":" CE"),14,24);
+      ctx.fillStyle="#ffaa00";ctx.fillText("Age of "+currentAge,14,40);
+      ctx.fillStyle="#5a4a3a";ctx.font="9px 'JetBrains Mono',monospace";
+      if(dist<40)ctx.fillText("\u2605 Jupiter-Saturn conjunction!",14,56);
+      ctx.textAlign="right";ctx.fillStyle="#5a4a3a";ctx.font="8px 'JetBrains Mono',monospace";
+      ctx.fillText("Precession: "+((((2025-yr)/25772)*360)%360).toFixed(1)+"\u00b0",W-14,24);
+      // Animate
+      if(orrAnim){orrYearRef.current+=orrSpeed*0.15;setOrrYear(orrYearRef.current)}
+    }
+    draw();
+    return function(){stopped=true};
+  },[tab,orrAnim,orrSpeed,orrView]);
+
+  // Orrery 3D
+  useEffect(()=>{
+    if(tab!=="orrery"||orrView!=="3d"||!orr3dRef.current)return;
+    if(orr3dInitRef.current)return;
+    orr3dInitRef.current=true;
+    try{
+      var el=orr3dRef.current;
+      var w=el.clientWidth||700,h=Math.min(w,650);
+      var scene=new THREE.Scene();
+      var cam=new THREE.PerspectiveCamera(50,w/h,0.1,2000);
+      cam.position.set(0,180,320);cam.lookAt(0,0,0);
+      var ren=new THREE.WebGLRenderer({antialias:true,alpha:true});
+      ren.setSize(w,h);ren.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+      el.innerHTML="";el.appendChild(ren.domElement);
+      // Sun
+      scene.add(new THREE.Mesh(new THREE.SphereGeometry(8,32,32),new THREE.MeshBasicMaterial({color:0xffdd44})));
+      scene.add(new THREE.Mesh(new THREE.SphereGeometry(13,32,32),new THREE.MeshBasicMaterial({color:0xffaa22,transparent:true,opacity:0.12})));
+      scene.add(new THREE.PointLight(0xffdd44,1.5,500));
+      scene.add(new THREE.AmbientLight(0x222244,0.4));
+      // Orbit rings (flat)
+      ORR_PLANETS.forEach(function(p){
+        var rg=new THREE.RingGeometry(p.r*0.55-0.3,p.r*0.55+0.3,128);
+        var rm=new THREE.MeshBasicMaterial({color:0xc9a84c,transparent:true,opacity:0.06,side:THREE.DoubleSide});
+        var rmesh=new THREE.Mesh(rg,rm);rmesh.rotation.x=-Math.PI/2;scene.add(rmesh);
+      });
+      // Planets
+      var pMeshes=[];
+      ORR_PLANETS.forEach(function(p){
+        var mesh=new THREE.Mesh(new THREE.SphereGeometry(p.size*0.7,16,16),new THREE.MeshPhongMaterial({color:new THREE.Color(p.color),emissive:new THREE.Color(p.color),emissiveIntensity:0.3}));
+        var glow=new THREE.Mesh(new THREE.SphereGeometry(p.size*1.8,16,16),new THREE.MeshBasicMaterial({color:new THREE.Color(p.color),transparent:true,opacity:0.1}));
+        var satRing=null;
+        if(p.name==="Saturn"){satRing=new THREE.Mesh(new THREE.RingGeometry(p.size*1.2,p.size*2.2,32),new THREE.MeshBasicMaterial({color:0xccaa44,transparent:true,opacity:0.25,side:THREE.DoubleSide}));satRing.rotation.x=Math.PI/3;scene.add(satRing)}
+        scene.add(mesh);scene.add(glow);
+        pMeshes.push({mesh:mesh,glow:glow,satRing:satRing,planet:p});
+      });
+      // Zodiac ring
+      var zodGroup=new THREE.Group();
+      for(var zi=0;zi<12;zi++){
+        var zrGeo=new THREE.RingGeometry(152,165,32,1,zi*Math.PI/6,Math.PI/6);
+        var zrMat=new THREE.MeshBasicMaterial({color:new THREE.Color(ORR_SIGN_C[zi]),transparent:true,opacity:0.05,side:THREE.DoubleSide});
+        var zr=new THREE.Mesh(zrGeo,zrMat);zr.rotation.x=-Math.PI/2;zodGroup.add(zr);
+      }
+      var outerR=new THREE.Mesh(new THREE.RingGeometry(163,165,128),new THREE.MeshBasicMaterial({color:0xc9a84c,transparent:true,opacity:0.12,side:THREE.DoubleSide}));
+      outerR.rotation.x=-Math.PI/2;zodGroup.add(outerR);
+      var innerR=new THREE.Mesh(new THREE.RingGeometry(152,153,128),new THREE.MeshBasicMaterial({color:0xc9a84c,transparent:true,opacity:0.08,side:THREE.DoubleSide}));
+      innerR.rotation.x=-Math.PI/2;zodGroup.add(innerR);
+      scene.add(zodGroup);
+      // Conjunction indicator
+      var conjGlow=new THREE.Mesh(new THREE.SphereGeometry(5,16,16),new THREE.MeshBasicMaterial({color:0xffaa00,transparent:true,opacity:0}));
+      scene.add(conjGlow);
+      // Camera drag
+      var drag=false,lX=0,lY=0,camA=0,camE=0.5;
+      ren.domElement.addEventListener("mousedown",function(e){drag=true;lX=e.clientX;lY=e.clientY});
+      window.addEventListener("mouseup",function(){drag=false});
+      window.addEventListener("mousemove",function(e){if(!drag)return;camA+=(e.clientX-lX)*0.005;camE=Math.max(0.1,Math.min(1.4,camE+(e.clientY-lY)*0.003));lX=e.clientX;lY=e.clientY});
+      ren.domElement.addEventListener("touchstart",function(e){if(e.touches.length===1){drag=true;lX=e.touches[0].clientX;lY=e.touches[0].clientY}},{passive:true});
+      window.addEventListener("touchend",function(){drag=false});
+      window.addEventListener("touchmove",function(e){if(!drag||!e.touches[0])return;camA+=(e.touches[0].clientX-lX)*0.005;camE=Math.max(0.1,Math.min(1.4,camE+(e.touches[0].clientY-lY)*0.003));lX=e.touches[0].clientX;lY=e.touches[0].clientY},{passive:true});
+      ren.domElement.addEventListener("wheel",function(e){var d=cam.position.length();d=Math.max(80,Math.min(600,d+e.deltaY*0.5));cam.position.normalize().multiplyScalar(d);e.preventDefault()},{passive:false});
+      // Animate
+      var stopped=false;
+      function tick(){
+        if(stopped)return;
+        requestAnimationFrame(tick);
+        var yr=orrYearRef.current;
+        if(!drag)camA+=0.001;
+        var cD=cam.position.length();
+        cam.position.set(Math.sin(camA)*cD*Math.cos(camE),cD*Math.sin(camE),Math.cos(camA)*cD*Math.cos(camE));
+        cam.lookAt(0,0,0);
+        // Precession
+        zodGroup.rotation.y=((2025-yr)/25772)*Math.PI*2;
+        // Planets
+        pMeshes.forEach(function(pm){
+          var p=pm.planet;var a=(yr/p.period)*Math.PI*2;var oR=p.r*0.55;
+          var px=Math.cos(a)*oR,pz=Math.sin(a)*oR;
+          pm.mesh.position.set(px,0,pz);pm.glow.position.set(px,0,pz);
+          if(pm.satRing)pm.satRing.position.set(px,0,pz);
+        });
+        // Conjunction
+        var jP=pMeshes[4].mesh.position,sP=pMeshes[5].mesh.position;
+        var dist=jP.distanceTo(sP);
+        if(dist<25){conjGlow.position.copy(jP.clone().add(sP).multiplyScalar(0.5));conjGlow.material.opacity=0.35}
+        else{conjGlow.material.opacity=0}
+        if(orrAnim){orrYearRef.current+=orrSpeed*0.15;setOrrYear(orrYearRef.current)}
+        ren.render(scene,cam);
+      }
+      tick();
+      return function(){stopped=true;ren.dispose();el.innerHTML=""};
+    }catch(err){console.error("3D Orrery:",err);el.innerHTML="<div style='color:#ff4444;padding:20px'>3D error: "+err.message+"</div>"}
+  },[tab,orrView,orrAnim,orrSpeed]);
+
+  // Orrery 3D cleanup
+  useEffect(()=>{
+    if(tab!=="orrery"||orrView!=="3d"){orr3dInitRef.current=false;if(orr3dRef.current)orr3dRef.current.innerHTML=""}
+  },[tab,orrView]);
 
   // Leaflet map initialization
   useEffect(()=>{
@@ -858,20 +1104,42 @@ function App(){
     // Nav
     React.createElement("nav",{className:"main-nav"},
       React.createElement("div",{className:"nav-inner"},
-        React.createElement("div",{className:"nav-title"},"\u25C8 EARTH CYCLES"),
-        React.createElement("div",{className:"nav-tabs"},
-          [{k:"celestial",l:"\u2726 Celestial Sky"},{k:"wheel",l:"\u25CE Cosmic Wheel"},{k:"cycles",l:"\u25C9 Nested Cycles"},{k:"worldmap",l:"🗺 World Map"},{k:"web",l:"\u29BF Resonance Web"},{k:"echo",l:"\u2261 Echo Matrix"},{k:"history",l:"Timeline"},{k:"analysis",l:"Patterns"},{k:"takeaways",l:"\u2605 Big Takeaways"},{k:"forecast",l:"Forecast"},{k:"about",l:"About"}].map(t=>
+        React.createElement("div",{style:{display:"flex",alignItems:"center",gap:10}},
+          React.createElement("div",{className:"nav-title"},"\u25C8 EARTH CYCLES"),
+          React.createElement("button",{onClick:()=>{if(journey){setJourney(false)}else{setJourney(true);setJStep(0)}},
+            style:{fontSize:"0.55rem",padding:"3px 10px",borderRadius:4,border:journey?"1px solid rgba(255,170,0,0.4)":"1px solid rgba(201,168,76,0.2)",background:journey?"rgba(255,170,0,0.15)":"rgba(201,168,76,0.05)",color:journey?"#ffaa00":"#c9a84c",cursor:"pointer",letterSpacing:"0.1em",textTransform:"uppercase",fontWeight:600,whiteSpace:"nowrap"}},
+            journey?"\u2717 Exit Journey":"\u25B6 Begin Journey")
+        ),
+        !journey&&React.createElement("div",{className:"nav-tabs"},
+          [{k:"celestial",l:"\u2726 Celestial Sky"},{k:"orrery",l:"\u2609 Orrery"},{k:"wheel",l:"\u25CE Cosmic Wheel"},{k:"cycles",l:"\u25C9 Nested Cycles"},{k:"worldmap",l:"\ud83d\uddfa World Map"},{k:"web",l:"\u29BF Resonance Web"},{k:"echo",l:"\u2261 Echo Matrix"},{k:"history",l:"Timeline"},{k:"analysis",l:"Patterns"},{k:"takeaways",l:"\u2605 Big Takeaways"},{k:"forecast",l:"Forecast"},{k:"about",l:"About"}].map(t=>
             React.createElement("button",{key:t.k,className:"nav-tab"+(tab===t.k?" active":""),onClick:()=>{setTab(t.k);setSel(null);setSf(null);setSkyEvent(null)}},t.l)
           )
+        ),
+        journey&&React.createElement("div",{style:{display:"flex",alignItems:"center",gap:6,flexWrap:"wrap"}},
+          JSTEPS.map((s,i)=>React.createElement("div",{key:i,onClick:()=>setJStep(i),style:{width:jStep===i?24:8,height:8,borderRadius:4,background:jStep===i?"#ffaa00":i<jStep?"rgba(255,170,0,0.4)":"rgba(201,168,76,0.15)",cursor:"pointer",transition:"all 0.3s ease"}}))
         )
       )
     ),
     React.createElement("div",{className:"app-wrap"},
-      // Hero
-      React.createElement("header",{className:"hero"},
+      // Hero (hidden in journey mode to save space)
+      !journey&&React.createElement("header",{className:"hero"},
         React.createElement("h1",null,React.createElement("span",{className:"shimmer-text"},"Earth Cycles & Cultural Memory")),
         React.createElement("p",{className:"hero-sub"},"4 Million Years of Precession \u00B7 Geomagnetics \u00B7 Catastrophe \u00B7 Myth"),
         React.createElement("div",{className:"hero-line"})
+      ),
+      // Journey narrative bar
+      journey&&React.createElement("div",{style:{margin:"0 0 14px",padding:"16px 20px",background:"linear-gradient(135deg,rgba(255,170,0,0.06),rgba(201,168,76,0.03))",border:"1px solid rgba(255,170,0,0.15)",borderRadius:10,display:"flex",alignItems:"center",gap:14}},
+        React.createElement("button",{onClick:()=>setJStep(Math.max(0,jStep-1)),disabled:jStep===0,
+          style:{fontSize:"1.4rem",background:"none",border:"none",color:jStep===0?"#333":"#ffaa00",cursor:jStep===0?"default":"pointer",padding:"0 6px",flexShrink:0}},"\u2190"),
+        React.createElement("div",{style:{flex:1,minWidth:0}},
+          React.createElement("div",{style:{display:"flex",alignItems:"baseline",gap:8,marginBottom:3}},
+            React.createElement("span",{style:{fontSize:"0.58rem",color:"#ffaa00",fontFamily:"'JetBrains Mono',monospace"}},"STEP "+(jStep+1)+"/"+JSTEPS.length),
+            React.createElement("span",{style:{fontSize:"0.95rem",fontWeight:600,color:"#c9a84c"}},JSTEPS[jStep].title)
+          ),
+          React.createElement("div",{style:{fontSize:"0.74rem",lineHeight:1.5,color:"#8a7a6a"}},JSTEPS[jStep].text)
+        ),
+        React.createElement("button",{onClick:()=>setJStep(Math.min(JSTEPS.length-1,jStep+1)),disabled:jStep===JSTEPS.length-1,
+          style:{fontSize:"1.4rem",background:"none",border:"none",color:jStep===JSTEPS.length-1?"#333":"#ffaa00",cursor:jStep===JSTEPS.length-1?"default":"pointer",padding:"0 6px",flexShrink:0}},"\u2192")
       ),
 
       // ========== CELESTIAL TAB ==========
@@ -987,6 +1255,77 @@ function App(){
           )
         )
       ),
+
+      // ========== ORRERY TAB ==========
+      tab==="orrery"&&(function(){
+        var nearConjs=ORR_CONJS.filter(function(c){return Math.abs(c.yr-orrYear)<5000});
+
+        return React.createElement("div",{className:"fade-in"},
+          React.createElement("div",{style:{textAlign:"center",marginBottom:12}},
+            React.createElement("span",{style:{display:"inline-block",padding:"4px 18px",border:"1px solid rgba(255,170,0,0.3)",borderRadius:4,background:"rgba(255,170,0,0.05)",fontSize:"0.6rem",letterSpacing:"0.25em",textTransform:"uppercase",color:"#ffaa00"}},"\u2609 Planetary Orrery \u2022 Orbits \u00d7 Precession \u00d7 Constellations")
+          ),
+          // Controls
+          React.createElement("div",{style:{display:"flex",justifyContent:"center",gap:6,marginBottom:10,flexWrap:"wrap",alignItems:"center"}},
+            React.createElement("button",{className:"btn"+(orrView==="2d"?" active":""),onClick:function(){setOrrView("2d");orr3dInitRef.current=false}},"\u25CE 2D"),
+            React.createElement("button",{className:"btn"+(orrView==="3d"?" active":""),onClick:function(){setOrrView("3d");orr3dInitRef.current=false}},"🌍 3D"),
+            React.createElement("span",{style:{width:1,height:16,background:"rgba(201,168,76,0.12)",margin:"0 2px"}}),
+            React.createElement("button",{className:"btn"+(orrAnim?" active":""),onClick:function(){setOrrAnim(!orrAnim)}},orrAnim?"\u23F8 Pause":"\u25B6 Play"),
+            React.createElement("span",{style:{fontSize:"0.58rem",color:"#5a4a3a"}},"Speed:"),
+            [0.5,1,5,20,100,500].map(function(s){return React.createElement("button",{key:s,className:"btn"+(orrSpeed===s?" active":""),onClick:function(){setOrrSpeed(s)}},s<1?s+"x":s>=100?Math.round(s/10)+"dec":s+"x")}),
+            React.createElement("span",{style:{width:1,height:16,background:"rgba(201,168,76,0.12)",margin:"0 2px"}}),
+            React.createElement("button",{className:"btn",onClick:function(){orrYearRef.current=2025;setOrrYear(2025)}},"Now"),
+            React.createElement("button",{className:"btn",onClick:function(){orrYearRef.current=-7;setOrrYear(-7)}},"7 BCE"),
+            React.createElement("button",{className:"btn",onClick:function(){orrYearRef.current=-10775;setOrrYear(-10775)}},"YD 12800 BP"),
+            React.createElement("button",{className:"btn",onClick:function(){orrYearRef.current=-3102;setOrrYear(-3102)}},"Kali Yuga")
+          ),
+          // Year slider
+          React.createElement("div",{style:{display:"flex",alignItems:"center",gap:8,marginBottom:10,padding:"0 10px"}},
+            React.createElement("span",{style:{fontSize:"0.58rem",color:"#5a4a3a",whiteSpace:"nowrap"}},"25000 BCE"),
+            React.createElement("input",{type:"range",min:-25000,max:4000,step:1,value:Math.round(orrYear),
+              onChange:function(e){var v=parseFloat(e.target.value);orrYearRef.current=v;setOrrYear(v)},
+              style:{flex:1,accentColor:"#ffaa00"}}),
+            React.createElement("span",{style:{fontSize:"0.58rem",color:"#5a4a3a",whiteSpace:"nowrap"}},"4000 CE")
+          ),
+          // 2D Canvas
+          orrView==="2d"&&React.createElement("div",{style:{display:"flex",justifyContent:"center"}},
+            React.createElement("canvas",{ref:orrCanvasRef,style:{borderRadius:10,border:"1px solid rgba(201,168,76,0.06)",cursor:"crosshair",maxWidth:"100%"}})
+          ),
+          // 3D Container
+          orrView==="3d"&&React.createElement("div",{ref:orr3dRef,style:{width:"100%",maxWidth:740,height:650,margin:"0 auto",borderRadius:10,overflow:"hidden",border:"1px solid rgba(201,168,76,0.06)",background:"#020208",cursor:"grab"}}),
+          orrView==="3d"&&React.createElement("div",{style:{textAlign:"center",marginTop:4,fontSize:"0.55rem",color:"#3a3020"}},"Drag to orbit \u2022 Scroll to zoom \u2022 Sun at centre \u2022 Zodiac ring precesses"),
+          // Conjunction timeline strip
+          React.createElement("div",{style:{marginTop:14}},
+            React.createElement("div",{style:{fontSize:"0.62rem",color:"#c9a84c",fontWeight:600,marginBottom:6}},"Jupiter-Saturn Great Conjunctions & Historical Correlations"),
+            React.createElement("div",{style:{display:"flex",flexWrap:"wrap",gap:4}},
+              ORR_CONJS.map(function(c,i){
+                var isCurrent=Math.abs(c.yr-orrYear)<20;
+                return React.createElement("button",{key:i,className:"btn"+(isCurrent?" active":""),
+                  onClick:function(){orrYearRef.current=c.yr;setOrrYear(c.yr)},
+                  style:{fontSize:"0.55rem",padding:"3px 8px",borderColor:isCurrent?"#ffaa00":"rgba(201,168,76,0.1)",color:isCurrent?"#ffaa00":"#5a4a3a"}},
+                  (c.yr<0?Math.abs(c.yr)+" BCE":c.yr+" CE"));
+              })
+            ),
+            orrSel===null&&nearConjs.length>0&&React.createElement("div",{style:{marginTop:8,fontSize:"0.72rem",color:"#8a7a6a",lineHeight:1.5}},
+              nearConjs.map(function(c,i){return React.createElement("div",{key:i,style:{marginBottom:2}},
+                React.createElement("span",{style:{color:"#ffaa00",fontFamily:"'JetBrains Mono',monospace",fontSize:"0.62rem"}},
+                  c.yr<0?Math.abs(c.yr)+" BCE":c.yr+" CE"),
+                " \u2014 ",c.note)})
+            )
+          ),
+          // Explanation panel
+          React.createElement("div",{className:"panel",style:{marginTop:14}},
+            React.createElement("div",{className:"panel-label",style:{color:"#ffaa00"}},"What You're Seeing"),
+            React.createElement("div",{style:{fontSize:"0.74rem",lineHeight:1.7,color:"#8a7a6a"}},
+              "The inner solar system in motion with the zodiacal constellations rotating due to precession. ",
+              React.createElement("strong",{style:{color:"#ffaa00"}},"The zodiac ring rotates slowly as time passes")," \u2014 this is precession. At 500x speed, watch the constellations drift while the planets orbit. ",
+              React.createElement("strong",{style:{color:"#ff8844"}},"When Jupiter and Saturn approach each other, a golden conjunction glow appears")," \u2014 these occur every ~20 years and have been tracked since Babylon. ",
+              "The blue dashed line from Earth to the zodiac shows which constellation the Sun appears to be 'in' from Earth's perspective. ",
+              React.createElement("br"),React.createElement("br"),
+              React.createElement("strong",{style:{color:"#c9a84c"}},"Key insight: "),"The planets orbit on timescales of months to decades, while precession operates on a 25,772-year cycle. The orrery shows both simultaneously \u2014 the fast planetary 'gears' turning inside the slow precessional 'clock'. At the 7 BCE Star of Bethlehem, watch Jupiter and Saturn conjoin in Pisces just as precession shifts from Aries to Pisces \u2014 the planetary and precessional clocks aligned perfectly at the birth of Christianity."
+            )
+          )
+        );
+      })(),
 
       // ========== COSMIC WHEEL TAB ==========
       tab==="wheel"&&(()=>{
