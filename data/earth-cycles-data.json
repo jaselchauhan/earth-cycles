@@ -1,0 +1,2553 @@
+{
+  "metadata": {
+    "title": "Earth Cycles & Cultural Memory \u2014 Complete Dataset",
+    "version": "2.2",
+    "exported": "2026-03-08T08:36:56.643Z",
+    "counts": {
+      "historicalEvents": 186,
+      "forecastEvents": 11,
+      "correlations": 9,
+      "layers": 14,
+      "patternFindings": 13,
+      "superCycles": 12,
+      "vedicCycles": 5,
+      "worldMapSites": 55
+    },
+    "precessionPeriod": 25772,
+    "description": "Complete structured dataset: 151 historical events spanning 4 million years across 14 layers, 11 forecast projections, 9 cross-layer correlations, 7 orbital super-cycles, 5 Vedic cosmic cycles, and 11 pattern analysis findings. Plus 37 georeferenced archaeological sites across 4 categories."
+  },
+  "layers": {
+    "g": {
+      "name": "Geomagnetic Reversals & Excursions",
+      "color": "#ff4444",
+      "icon": "\ud83e\uddf2",
+      "count": 14
+    },
+    "p": {
+      "name": "Axial Precession / Great Years",
+      "color": "#ffaa00",
+      "icon": "\u27f3",
+      "count": 8
+    },
+    "cl": {
+      "name": "Climate & Catastrophe Events",
+      "color": "#44bbff",
+      "icon": "\ud83c\udf0a",
+      "count": 8
+    },
+    "e": {
+      "name": "Hominin Evolution",
+      "color": "#88cc44",
+      "icon": "\ud83e\uddec",
+      "count": 5
+    },
+    "cu": {
+      "name": "Cultural Memory & Myth",
+      "color": "#cc77ff",
+      "icon": "\ud83d\udcdc",
+      "count": 15
+    },
+    "s": {
+      "name": "Structural Mysteries & Megaliths",
+      "color": "#ff8844",
+      "icon": "\ud83d\udd3a",
+      "count": 5
+    },
+    "hi": {
+      "name": "Hindu / Vedic",
+      "color": "#ff6600",
+      "icon": "\ud83d\udd49",
+      "count": 18
+    },
+    "ch": {
+      "name": "Christianity / Bible",
+      "color": "#6699ff",
+      "icon": "\u271e",
+      "count": 12
+    },
+    "cn": {
+      "name": "Chinese Tradition",
+      "color": "#ee4444",
+      "icon": "\u262f",
+      "count": 10
+    },
+    "is": {
+      "name": "Islam",
+      "color": "#22bb66",
+      "icon": "\u262a",
+      "count": 8
+    },
+    "az": {
+      "name": "Aztec / Mesoamerican",
+      "color": "#dd44aa",
+      "icon": "\ud83c\udf1e",
+      "count": 10
+    },
+    "no": {
+      "name": "Norse / Germanic",
+      "color": "#88ccee",
+      "icon": "\u26a1",
+      "count": 8
+    },
+    "dk": {
+      "name": "Dark Cults / Occult",
+      "color": "#990066",
+      "icon": "\ud83d\udc80",
+      "count": 18
+    },
+    "at": {
+      "name": "Atlantis / Thoth / Hermetica",
+      "color": "#00ccaa",
+      "icon": "\ud83d\udd2e",
+      "count": 12
+    }
+  },
+  "events": [
+    {
+      "id": 1,
+      "layer": "g",
+      "dateBP": 3600000,
+      "name": "Gauss-Gilbert Reversal",
+      "description": "Major polarity reversal marking the Gilbert/Gauss boundary.",
+      "significance": "One of the oldest documented full reversals."
+    },
+    {
+      "id": 4,
+      "layer": "g",
+      "dateBP": 2600000,
+      "name": "Matuyama-Gauss Reversal",
+      "description": "Transition from Gauss normal to Matuyama reversed. Coincides with onset of Northern Hemisphere glaciation.",
+      "significance": "Beginning of the Pleistocene magnetic epoch."
+    },
+    {
+      "id": 6,
+      "layer": "g",
+      "dateBP": 1950000,
+      "name": "Olduvai Normal Subchron",
+      "description": "170,000-year normal interval within the Matuyama. Named after Olduvai Gorge.",
+      "significance": "Coincides with early Homo habilis and earliest stone tools."
+    },
+    {
+      "id": 10,
+      "layer": "g",
+      "dateBP": 780000,
+      "name": "Brunhes-Matuyama Reversal",
+      "description": "Most recent full reversal. Transition took 7,000-22,000 years.",
+      "significance": "We have been in the Brunhes normal chron ever since. Homo erectus was dominant."
+    },
+    {
+      "id": 11,
+      "layer": "g",
+      "dateBP": 610000,
+      "name": "Big Lost Excursion",
+      "description": "Significant excursion recorded in Idaho lava flows and deep-sea sediments.",
+      "significance": "Earliest well-documented Brunhes excursion."
+    },
+    {
+      "id": 14,
+      "layer": "g",
+      "dateBP": 260000,
+      "name": "Pringle Falls Excursion",
+      "description": "Identified in Oregon lake sediments. Significant field deviation.",
+      "significance": "Excursions continued regularly through the middle Brunhes."
+    },
+    {
+      "id": 15,
+      "layer": "g",
+      "dateBP": 188000,
+      "name": "Iceland Basin Excursion",
+      "description": "Well-documented in North Atlantic sediments. Dramatic intensity drop.",
+      "significance": "Coincides with early anatomically modern Homo sapiens."
+    },
+    {
+      "id": 16,
+      "layer": "g",
+      "dateBP": 120000,
+      "name": "Blake Excursion",
+      "description": "Major ~5,000 year excursion. Field dropped to ~20% of normal. Possible brief reversal.",
+      "significance": "Coincides with Eemian interglacial and first human migrations from Africa."
+    },
+    {
+      "id": 17,
+      "layer": "g",
+      "dateBP": 64000,
+      "name": "Norwegian-Greenland Sea Excursion",
+      "description": "High-latitude marine evidence of significant field weakening.",
+      "significance": "Period of rapid behavioral modernization in Homo sapiens."
+    },
+    {
+      "id": 18,
+      "layer": "g",
+      "dateBP": 41000,
+      "name": "Laschamp Excursion",
+      "description": "Most studied excursion. Field dropped to ~5% of present. Poles shifted to equator. Lasted ~1,500 years.",
+      "significance": "CRITICAL \u2014 Neanderthal extinction, cultural shifts, Adams Event hypothesis links to global environmental crisis."
+    },
+    {
+      "id": 19,
+      "layer": "g",
+      "dateBP": 34000,
+      "name": "Mono Lake Excursion",
+      "description": "California lake sediments. Debate whether distinct from Laschamp.",
+      "significance": "Coincides with Upper Paleolithic cultural explosion."
+    },
+    {
+      "id": 20,
+      "layer": "g",
+      "dateBP": 24000,
+      "name": "Lake Mungo Excursion",
+      "description": "Australian sediments. Brief excursion during Last Glacial Maximum.",
+      "significance": "Peak ice age conditions."
+    },
+    {
+      "id": 21,
+      "layer": "g",
+      "dateBP": 13000,
+      "name": "Gothenburg Excursion",
+      "description": "Controversial. Evidence from Scandinavian lake sediments near end of Ice Age.",
+      "significance": "Coincides with Younger Dryas, Clovis disappearance, megafauna extinctions."
+    },
+    {
+      "id": 22,
+      "layer": "g",
+      "dateBP": 2800,
+      "name": "Sterno-Etrussia Excursion",
+      "description": "Recent minor excursion. Brief field deviation detected in archaeological materials.",
+      "significance": "Coincides with the Bronze Age Collapse (~1200-800 BCE)."
+    },
+    {
+      "id": 107,
+      "layer": "p",
+      "dateBP": 25772,
+      "name": "~1 Great Year Ago",
+      "description": "One complete precession cycle. Beginning of last glacial maximum buildup.",
+      "significance": "Every ~25,772 years the zodiacal ages complete. Ancient traditions encode this."
+    },
+    {
+      "id": 108,
+      "layer": "p",
+      "dateBP": 23600,
+      "name": "Age of Leo",
+      "description": "Vernal equinox in Leo. Peak LGM. Ice sheets at greatest extent.",
+      "significance": "The Sphinx \u2014 a lion facing east toward Leo at the vernal equinox."
+    },
+    {
+      "id": 111,
+      "layer": "p",
+      "dateBP": 17150,
+      "name": "Age of Taurus",
+      "description": "Vernal equinox in Taurus. Deglaciation. Proto-agriculture.",
+      "significance": "Bull imagery in Lascaux cave art (~17,000 BP)."
+    },
+    {
+      "id": 112,
+      "layer": "p",
+      "dateBP": 15000,
+      "name": "Age of Aries",
+      "description": "Rapid warming. Meltwater pulses. Massive sea level rise.",
+      "significance": "Ram/sheep symbolism pervades this era."
+    },
+    {
+      "id": 113,
+      "layer": "p",
+      "dateBP": 12850,
+      "name": "Age of Pisces (ancient)",
+      "description": "Younger Dryas within this age. Catastrophic climate reversal.",
+      "significance": "Fish symbolism. Deluge narratives. G\u00f6bekli Tepe. The 'gods' arrive."
+    },
+    {
+      "id": 114,
+      "layer": "p",
+      "dateBP": 10700,
+      "name": "Age of Aquarius (ancient)",
+      "description": "Holocene warming. Agriculture invented independently in multiple regions.",
+      "significance": "The Water Bearer. Civilisation 'restarts'."
+    },
+    {
+      "id": 116,
+      "layer": "p",
+      "dateBP": 6400,
+      "name": "Age of Sagittarius",
+      "description": "First cities. Uruk. Sumerian civilization. Writing invented.",
+      "significance": "Sumerians recorded earliest written accounts of the 'gods'."
+    },
+    {
+      "id": 119,
+      "layer": "p",
+      "dateBP": 150,
+      "name": "Pisces \u2192 Aquarius (now)",
+      "description": "Current transition zone. Estimates range from 1800s to 2600s CE.",
+      "significance": "The 'dawning of the Age of Aquarius.' Geomagnetic field weakening."
+    },
+    {
+      "id": 205,
+      "layer": "cl",
+      "dateBP": 74000,
+      "name": "Toba Supervolcanic Eruption",
+      "description": "VEI 8. Volcanic winter for years. Possible genetic bottleneck to 3,000-10,000 individuals.",
+      "significance": "Closest humanity came to extinction."
+    },
+    {
+      "id": 206,
+      "layer": "cl",
+      "dateBP": 26000,
+      "name": "Last Glacial Maximum",
+      "description": "Peak ice age. 3-4 km ice over North America/Europe. Sea levels ~125m below present.",
+      "significance": "Humanity in scattered refugia. Land bridges connected continents."
+    },
+    {
+      "id": 207,
+      "layer": "cl",
+      "dateBP": 14600,
+      "name": "Meltwater Pulse 1A",
+      "description": "~20m sea rise in ~500 years. Catastrophic ice sheet collapses.",
+      "significance": "Any coastal civilization devastated. Strong 'universal flood' candidate."
+    },
+    {
+      "id": 208,
+      "layer": "cl",
+      "dateBP": 12900,
+      "name": "Younger Dryas Onset",
+      "description": "Sudden ~7\u00b0C drop in decades. Lasted ~1,200 years. Possible cosmic impact.",
+      "significance": "THE pivotal catastrophe. Clovis disappearance, megafauna extinction, G\u00f6bekli Tepe."
+    },
+    {
+      "id": 209,
+      "layer": "cl",
+      "dateBP": 11600,
+      "name": "Holocene Begins",
+      "description": "~10\u00b0C rise in possibly one decade. Modern warm period begins.",
+      "significance": "Agriculture appears in multiple regions. Plato's Atlantis date = ~11,600 BP."
+    },
+    {
+      "id": 212,
+      "layer": "cl",
+      "dateBP": 5900,
+      "name": "End of Green Sahara",
+      "description": "Rapid Saharan aridification. Lush grassland \u2192 desert in centuries.",
+      "significance": "Population displacement to Nile Valley \u2014 possibly triggering Egyptian civilization."
+    },
+    {
+      "id": 213,
+      "layer": "cl",
+      "dateBP": 4200,
+      "name": "4.2 Kiloyear Event",
+      "description": "~200 year drought. Old Kingdom Egypt, Akkadian Empire, Indus Valley all collapsed.",
+      "significance": "Three major civilizations collapsed simultaneously."
+    },
+    {
+      "id": 214,
+      "layer": "cl",
+      "dateBP": 3200,
+      "name": "Bronze Age Collapse",
+      "description": "Cascading Mediterranean/Near East collapse ~1200-1150 BCE.",
+      "significance": "Coincides with Sterno-Etrussia excursion."
+    },
+    {
+      "id": 300,
+      "layer": "e",
+      "dateBP": 3900000,
+      "name": "Australopithecus afarensis",
+      "description": "Bipedal hominins. Small-brained but upright-walking. Lucy.",
+      "significance": "Earliest confirmed bipedal hominins."
+    },
+    {
+      "id": 304,
+      "layer": "e",
+      "dateBP": 1900000,
+      "name": "Homo erectus Emerges",
+      "description": "First to leave Africa. Controlled fire. Acheulean hand axes.",
+      "significance": "Survived ~1.8 million years."
+    },
+    {
+      "id": 308,
+      "layer": "e",
+      "dateBP": 300000,
+      "name": "Homo sapiens Emerges",
+      "description": "Earliest anatomically modern humans. Jebel Irhoud, Morocco.",
+      "significance": "Our species is born."
+    },
+    {
+      "id": 311,
+      "layer": "e",
+      "dateBP": 70000,
+      "name": "Out of Africa Migration",
+      "description": "Major wave into Arabia, Asia, Europe, Australia.",
+      "significance": "All non-Africans descend from this wave."
+    },
+    {
+      "id": 313,
+      "layer": "e",
+      "dateBP": 40000,
+      "name": "Neanderthal Extinction",
+      "description": "Last Neanderthals disappear. Final holdouts in southern Iberia.",
+      "significance": "Coincides with Laschamp excursion. Adams Event hypothesis."
+    },
+    {
+      "id": 401,
+      "layer": "cu",
+      "dateBP": 40000,
+      "name": "Upper Paleolithic Revolution",
+      "description": "Explosion of art, music, symbolic objects, complex tools.",
+      "significance": "Something catalyzed a massive cultural leap."
+    },
+    {
+      "id": 404,
+      "layer": "cu",
+      "dateBP": 17000,
+      "name": "Lascaux Cave Paintings",
+      "description": "Hall of the Bulls with Taurus. May depict Pleiades cluster.",
+      "significance": "May encode astronomical/precessional knowledge."
+    },
+    {
+      "id": 405,
+      "layer": "cu",
+      "dateBP": 12800,
+      "name": "Younger Dryas Impact Myths",
+      "description": "Multiple traditions record catastrophe. Physical evidence: nanodiamonds, spherules.",
+      "significance": "Aboriginal, Mesoamerican, and earliest flood narratives."
+    },
+    {
+      "id": 406,
+      "layer": "cu",
+      "dateBP": 11600,
+      "name": "Plato's Atlantis Date",
+      "description": "Atlantis sank ~9,000 years before Solon = ~11,600 BP.",
+      "significance": "Precisely coincides with Younger Dryas end and massive sea level rise."
+    },
+    {
+      "id": 407,
+      "layer": "cu",
+      "dateBP": 11500,
+      "name": "'Arrival of the Gods'",
+      "description": "Multiple cultures: god-like beings arrive post-catastrophe to teach civilization. Apkallu, Zep Tepi, Rishis.",
+      "significance": "Universal 'civilizer myth'. G\u00f6bekli Tepe appears with no developmental precursors."
+    },
+    {
+      "id": 408,
+      "layer": "cu",
+      "dateBP": 10500,
+      "name": "Egyptian Zep Tepi",
+      "description": "Egyptian 'First Time'. Gods ruled on Earth. Edfu texts describe flood destroying earlier world.",
+      "significance": "Builder Gods and the Shebtiw rebuilt civilization."
+    },
+    {
+      "id": 409,
+      "layer": "cu",
+      "dateBP": 9000,
+      "name": "Vedic Saptarishi (Seven Sages)",
+      "description": "Seven Rishis \u2014 Vasishtha, Bharadvaja, Jamadagni, Gautama, Atri, Vishvamitra, Kashyapa (names vary by text). Mind-born sons of Brahma. Preserved the Vedas through Pralaya. Re-seeded civilisation after each catastrophe. Identified with the seven stars of Ursa Major (Big Dipper). New Saptarishi appointed each Manvantara (~306M years).",
+      "significance": "The Saptarishi are not fixed individuals but recurring ROLES \u2014 a rotating team of civilisation custodians reappointed each age. They are literally encoded as stars (Ursa Major). The Saptarishi calendar (2,700-year cycle) tracks their pointer through the 27 nakshatras. Each Rishi founded a gotra (lineage) that persists to this day in Hindu society."
+    },
+    {
+      "id": 410,
+      "layer": "cu",
+      "dateBP": 8000,
+      "name": "Sumerian Apkallu (Seven Sages)",
+      "description": "Seven demi-gods created by Enki in the Abzu (cosmic deep). Each counselled one of seven antediluvian kings. The first was Uanna/Oannes/Adapa \u2014 half-fish, half-man \u2014 who emerged daily from the sea to teach writing, law, agriculture, architecture, and astronomy. Berossus (~300 BCE): 'From that time, nothing material has been added by way of improvement.' The seven Apkallu founded the seven ancient cities: Eridu, Ur, Nippur, Kullab, Kesh, Lagash, and Shuruppak.",
+      "significance": "Seven sages, each paired with a king, teaching civilisation before the Flood. After the Flood, the Apkallu became human advisers called Ummanu \u2014 a degradation from divine to mortal. Scholar Amar Annus has argued the Apkallu are the original model for the biblical Watchers of Enoch. The fish-cloak imagery was replicated by Assyrian priests for millennia."
+    },
+    {
+      "id": 4101,
+      "layer": "cu",
+      "dateBP": 10500,
+      "name": "Egyptian Seven Builder Gods (Edfu/Shemsu Hor)",
+      "description": "The Edfu Building Texts describe the Shebtiw \u2014 seven (or a group of) divine builder-sages who arrived in Egypt after a primordial flood destroyed 'the Homeland of the Gods.' They established sacred mounds and built the first temples. Closely related: the Shemsu Hor ('Followers of Horus'), a semi-divine lineage who ruled Egypt for thousands of years before the dynastic pharaohs according to the Turin King List and Manetho.",
+      "significance": "The Turin King List records the Shemsu Hor ruling for 13,420 years before Menes (~3100 BCE), placing their start at ~16,500 BP. Manetho's account gives an even longer pre-dynastic divine rule. The Edfu texts explicitly describe post-flood reconstruction by these beings \u2014 matching the Apkallu and Saptarishi narratives precisely."
+    },
+    {
+      "id": 4102,
+      "layer": "cu",
+      "dateBP": 7500,
+      "name": "Enoch: The Seventh from Adam",
+      "description": "In Genesis, Enoch is the seventh generation from Adam. He 'walked with God, and he was not, for God took him' \u2014 he ascended to heaven without dying. In 1 Enoch, he is shown the secrets of astronomy, the calendar, the movements of stars, and the workings of the cosmos. He records this knowledge in books for future generations.",
+      "significance": "Enoch as the SEVENTH from Adam directly parallels the Seven Sages/Apkallu. The Apkallu sage Utuabzu was said to have 'ascended to heaven' \u2014 identical to Enoch's fate. Scholar Helge Kvanvig has argued that the Enoch tradition is directly derived from the Apkallu mythology. In Islam, Enoch is identified with the prophet Idris, who is also identified with Hermes Trismegistus."
+    },
+    {
+      "id": 4103,
+      "layer": "cn",
+      "dateBP": 2775,
+      "name": "Seven Sages of the Bamboo Grove (China)",
+      "description": "Seven scholars, poets, and musicians of 3rd century CE China (Wei-Jin period): Xi Kang, Ruan Ji, Shan Tao, Xiang Xiu, Liu Ling, Ruan Xian, and Wang Rong. They withdrew from corrupt court life to pursue Daoist philosophy, poetry, music, and wine in a bamboo grove.",
+      "significance": "While later than the other Seven Sages traditions, the Chinese version preserves the same archetype: seven wise figures who hold knowledge outside of conventional power structures. They emerged during a period of political chaos (the Three Kingdoms), paralleling how other Seven Sages appear during or after catastrophes."
+    },
+    {
+      "id": 4104,
+      "layer": "cu",
+      "dateBP": 2575,
+      "name": "Seven Sages of Greece",
+      "description": "Traditionally: Thales of Miletus, Solon of Athens, Chilon of Sparta, Bias of Priene, Cleobulus of Lindos, Pittacus of Mytilene, and Periander of Corinth. Active in the 6th century BCE. Credited with foundational philosophical maxims ('Know thyself,' 'Nothing in excess') and establishing Greek law, science, and political thought.",
+      "significance": "The Greek Seven Sages appear during the Axial Age \u2014 the same ~500 BCE window as Buddha, Confucius, Laozi, Mahavira, and the major Upanishad authors. Seven sages appearing simultaneously across multiple civilisations during the same century. Solon \u2014 one of the Seven \u2014 is the Greek who brought the Atlantis account from the Egyptian temple at Sais."
+    },
+    {
+      "id": 413,
+      "layer": "cu",
+      "dateBP": 6000,
+      "name": "Book of Enoch / Watchers",
+      "description": "200 Watchers descended on Mount Hermon. Taught forbidden knowledge. Mated with humans \u2192 Nephilim.",
+      "significance": "Parallels Anunnaki, Greek Titans, Vedic Devas."
+    },
+    {
+      "id": 415,
+      "layer": "cu",
+      "dateBP": 5000,
+      "name": "Gilgamesh Flood",
+      "description": "Oldest written flood narrative. Utnapishtim warned by Enki to build a boat.",
+      "significance": "Nearly identical to Noah. Shared memory of real events."
+    },
+    {
+      "id": 418,
+      "layer": "cu",
+      "dateBP": 3600,
+      "name": "Anunnaki Codified",
+      "description": "Sumerian texts: 'those who from heaven came down.' Created humanity via genetic mixing.",
+      "significance": "Remarkably specific hybrid creation account."
+    },
+    {
+      "id": 420,
+      "layer": "cu",
+      "dateBP": 2500,
+      "name": "Vedic Yuga Cycle",
+      "description": "Repeating ages: Satya, Treta, Dvapara, Kali. Maha Yuga = 4,320,000 years.",
+      "significance": "4,320,000 is a precessional multiple. Number 432 appears across cultures."
+    },
+    {
+      "id": 500,
+      "layer": "s",
+      "dateBP": 11600,
+      "name": "G\u00f6bekli Tepe",
+      "description": "T-shaped pillars to 6m/10 tons. No agriculture. Deliberately buried ~8,000 BCE.",
+      "significance": "Built by 'hunter-gatherers'. Pillar 43 may encode Younger Dryas impact date."
+    },
+    {
+      "id": 502,
+      "layer": "s",
+      "dateBP": 10500,
+      "name": "Great Sphinx (Water Erosion)",
+      "description": "Schoch: vertical erosion from rainfall pushes origin to ~10,500 BCE+.",
+      "significance": "At ~10,500 BCE the lion Sphinx would face Leo at the vernal equinox."
+    },
+    {
+      "id": 510,
+      "layer": "s",
+      "dateBP": 4570,
+      "name": "Great Pyramid of Giza",
+      "description": "2.3 million blocks. True north within 3/60th degree. Base level within 2.1cm across 230m.",
+      "significance": "Shaft alignments may match ~10,500 BCE stellar positions."
+    },
+    {
+      "id": 511,
+      "layer": "s",
+      "dateBP": 4500,
+      "name": "Sacsayhuam\u00e1n",
+      "description": "200-ton polygonal blocks, knife-blade joints. Inca claimed they inherited it.",
+      "significance": "No conventional explanation for the stone-working precision."
+    },
+    {
+      "id": 515,
+      "layer": "s",
+      "dateBP": 2000,
+      "name": "Baalbek Trilithon",
+      "description": "Three ~800-ton stones 7m above ground. Romans built atop much older platform.",
+      "significance": "Largest stones ever moved by humans. Technology unknown."
+    },
+    {
+      "id": 600,
+      "layer": "hi",
+      "dateBP": 3893000,
+      "name": "Satya Yuga (Traditional)",
+      "description": "Golden Age. Dharma on 4 legs. Duration: 1,728,000 years. Humans spiritually perfect.",
+      "significance": "Traditional Puranic dating. The 4:3:2:1 ratio encodes 432, appearing across cultures."
+    },
+    {
+      "id": 601,
+      "layer": "hi",
+      "dateBP": 2165000,
+      "name": "Treta Yuga (Traditional)",
+      "description": "Silver Age. Dharma on 3 legs. Duration: 1,296,000 years. Virtue diminishes by one quarter.",
+      "significance": "Vishnu incarnates as Vamana, Parashurama, and Rama during this age."
+    },
+    {
+      "id": 602,
+      "layer": "hi",
+      "dateBP": 869000,
+      "name": "Dvapara Yuga (Traditional)",
+      "description": "Bronze Age. Dharma on 2 legs. Duration: 864,000 years. Disease and discontent arise.",
+      "significance": "Krishna appears. Vyasa divides the Vedas."
+    },
+    {
+      "id": 603,
+      "layer": "hi",
+      "dateBP": 12960,
+      "name": "Yukteswar Model: Full Descending Arc",
+      "description": "Sri Yukteswar's precession-based model: Satya=4800yr, Treta=3600yr, Dvapara=2400yr, Kali=1200yr. Total: 12,000 years = half a Great Year.",
+      "significance": "Maps directly to precession (~25,920yr). Places us in ascending Dvapara \u2014 age of increasing energy awareness."
+    },
+    {
+      "id": 604,
+      "layer": "hi",
+      "dateBP": 10000,
+      "name": "Manu's Flood / Matsya Avatar",
+      "description": "Vishnu as fish warns Manu of deluge. Manu builds boat, preserves Vedas and seeds of life.",
+      "significance": "Parallels Noah, Utnapishtim, Deucalion. Fish avatar connects to Sumerian Oannes."
+    },
+    {
+      "id": 605,
+      "layer": "hi",
+      "dateBP": 8500,
+      "name": "Vedic Sarasvati River",
+      "description": "Rigveda describes Sarasvati as mighty river. Ghaggar-Hakra dried ~3900 BCE, suggesting Vedic hymns predate this.",
+      "significance": "If eyewitness, core Vedic knowledge extends to ~6500 BCE or earlier."
+    },
+    {
+      "id": 606,
+      "layer": "hi",
+      "dateBP": 7140,
+      "name": "Rama / Ramayana Era",
+      "description": "Astronomical dating places Rama at ~5114 BCE. Flying vehicles (Pushpaka Vimana), advanced weapons (Brahmastra), bridge engineering (Rama Setu).",
+      "significance": "Describes technology beyond its era. Underwater remains of Adam's Bridge are debated."
+    },
+    {
+      "id": 607,
+      "layer": "hi",
+      "dateBP": 5150,
+      "name": "Kurukshetra War / Mahabharata",
+      "description": "Great war ~3138 BCE. Armies of millions using devastating weapons. Krishna delivers Bhagavad Gita to Arjuna.",
+      "significance": "Weapons described resemble nuclear/directed energy. Aftermath describes radiation-like effects. Transition from Dvapara to Kali Yuga."
+    },
+    {
+      "id": 608,
+      "layer": "hi",
+      "dateBP": 5127,
+      "name": "Kali Yuga Begins (3102 BCE)",
+      "description": "Current age begins with Krishna's departure, 35 years after Kurukshetra.",
+      "significance": "432,000 years in traditional reckoning. The number 432 is precessional."
+    },
+    {
+      "id": 609,
+      "layer": "hi",
+      "dateBP": 3900,
+      "name": "Rigveda Compilation",
+      "description": "Dating debated. Western: ~1500 BCE. Internal evidence (astronomy, river geography) suggests much older.",
+      "significance": "Describes precession, cosmic cycles, consciousness states paralleling modern physics."
+    },
+    {
+      "id": 610,
+      "layer": "hi",
+      "dateBP": 2550,
+      "name": "Upanishads & Buddha (~500 BCE)",
+      "description": "Major Upanishads composed. Buddha enlightened ~528 BCE. Mahavira founds Jainism.",
+      "significance": "The Axial Age \u2014 simultaneous spiritual awakening globally."
+    },
+    {
+      "id": 611,
+      "layer": "hi",
+      "dateBP": 2500,
+      "name": "Vedic Yuga Cycle Codified",
+      "description": "Full system: Satya(1.728M)+Treta(1.296M)+Dvapara(864K)+Kali(432K) = 4,320,000 year Maha Yuga.",
+      "significance": "4,320,000 is a precessional multiple. Base 432 appears in Babylonian king lists and Norse mythology."
+    },
+    {
+      "id": 612,
+      "layer": "hi",
+      "dateBP": 2500,
+      "name": "Kalpa / Day of Brahma (Vishnu Purana)",
+      "description": "One Day of Brahma = 1,000 Maha Yugas = 4,320,000,000 years. One Night of Brahma is the same duration. During the Night, the universe rests in dissolution (Pralaya). Each Day contains 14 Manvantaras, each governed by a different Manu.",
+      "significance": "CRITICAL: Earth's age measured by radiometric dating = 4.54 billion years. The Vishnu Purana's Day of Brahma = 4.32 billion years. This is 95.2% accurate compared to the scientifically measured age of the planet (4.8% margin). A 'mythological' number matches a measurement requiring 20th-century nuclear physics."
+    },
+    {
+      "id": 613,
+      "layer": "hi",
+      "dateBP": 2500,
+      "name": "Manvantara System (Vishnu Purana)",
+      "description": "14 Manus govern one Day of Brahma. Each Manu rules for 71 Maha Yugas (~306,720,000 years). At the end of each Manvantara, a partial dissolution (Pralaya) occurs \u2014 floods, catastrophes, civilisational reset. A new Manu then re-seeds life and civilisation. New Saptarishi (Seven Sages) are appointed each Manvantara.",
+      "significance": "This is the meta-structure above the Yuga cycle. It explains why the Seven Sages' names change across texts \u2014 they are recurring roles, not fixed individuals. Each Manvantara ends with a catastrophe-and-rebirth cycle, exactly mirroring the Younger Dryas \u2192 G\u00f6bekli Tepe pattern at a larger timescale."
+    },
+    {
+      "id": 614,
+      "layer": "hi",
+      "dateBP": 2500,
+      "name": "Dashavatara \u2014 Ten Avatars of Vishnu",
+      "description": "Vishnu incarnates in each age in a specific form: 1. Matsya (fish), 2. Kurma (tortoise), 3. Varaha (boar), 4. Narasimha (half-man half-lion), 5. Vamana (dwarf human), 6. Parashurama (axe-wielding man), 7. Rama (king-warrior), 8. Krishna (philosopher-statesman), 9. Buddha (enlightened teacher), 10. Kalki (future destroyer/renewer).",
+      "significance": "The sequence tracks biological evolution: aquatic \u2192 amphibian \u2192 land mammal \u2192 transitional form \u2192 small human \u2192 tool-using human \u2192 organised society \u2192 complex civilisation \u2192 transcendent consciousness \u2192 cyclical reset. This parallels Darwinian evolution \u2014 encoded in Vedic texts thousands of years before Darwin."
+    },
+    {
+      "id": 615,
+      "layer": "hi",
+      "dateBP": 2500,
+      "name": "Four Types of Pralaya (Vishnu Purana)",
+      "description": "Naimittika: periodic dissolution at end of each Kalpa (4.32B years). Prakritika: elemental dissolution at end of Brahma's life (311 trillion years). Atyantika: individual liberation from the cycle. Nitya: constant daily dissolution through death and rebirth of all beings.",
+      "significance": "The Vishnu Purana distinguishes between catastrophe cycles at four different timescales \u2014 daily, epochal, cosmic, and ultimate. This is precisely the multi-scale awareness the timeline data reveals: excursions (~25K), glacial cycles (~100K), reversals (~300K), and the full Yuga cycle (4.32M)."
+    },
+    {
+      "id": 616,
+      "layer": "hi",
+      "dateBP": 2500,
+      "name": "Brahma's Lifespan: 311 Trillion Years",
+      "description": "Brahma lives for 100 'years' of his time. Each year = 360 Days and Nights of Brahma. Total = 311,040,000,000,000 years. After this, the entire universe dissolves completely (Maha Pralaya) and is reborn. We are said to be in the 51st year of the current Brahma \u2014 roughly 155 trillion years into the cycle.",
+      "significance": "While this number doesn't match known cosmological measurements directly, theoretical models for universal heat death extend to 10^100+ years. The concept of cyclical universal creation and dissolution predates modern Big Bounce cosmology by millennia."
+    },
+    {
+      "id": 617,
+      "layer": "hi",
+      "dateBP": 2500,
+      "name": "Vishnu Purana: Cosmic Ocean & Creation",
+      "description": "Between Kalpas, Vishnu sleeps on the cosmic serpent Shesha in the Ocean of Milk (Kshira Sagara). From his navel grows a lotus, from which Brahma emerges to create the next universe. The serpent Shesha has 1,000 heads and holds all the planets.",
+      "significance": "The Cosmic Ocean between creations parallels the primordial waters in Genesis ('the Spirit of God moved upon the face of the waters'), the Egyptian Nun (primordial ocean), and the Norse Ginnungagap. Creation emerging from water is universal across every tradition in the dataset."
+    },
+    {
+      "id": 700,
+      "layer": "ch",
+      "dateBP": 6030,
+      "name": "Creation (Ussher: 4004 BCE)",
+      "description": "Archbishop Ussher: October 23, 4004 BCE. Septuagint: ~5500 BCE. Genesis creation in 6 days.",
+      "significance": "Encodes cosmic cycles theme: order from chaos, golden age, progressive decline."
+    },
+    {
+      "id": 701,
+      "layer": "ch",
+      "dateBP": 4375,
+      "name": "Noah's Flood (~2348 BCE)",
+      "description": "Genesis 6-9. Global flood; Noah builds ark. 40 days rain. Waters cover Earth.",
+      "significance": "Most direct biblical parallel to Sumerian/Babylonian flood accounts."
+    },
+    {
+      "id": 702,
+      "layer": "ch",
+      "dateBP": 5600,
+      "name": "Tower of Babel",
+      "description": "Genesis 11. One language, tower to heaven. God confuses languages, scatters humanity.",
+      "significance": "Memory of pre-flood unity and catastrophic scattering. Parallels in Sumerian and Mayan."
+    },
+    {
+      "id": 703,
+      "layer": "ch",
+      "dateBP": 4025,
+      "name": "Abraham (~2000 BCE)",
+      "description": "Called from Ur of the Chaldees. Covenant established. Father of Isaac, grandfather of Jacob.",
+      "significance": "Emerges from Sumerian Ur \u2014 connecting Bible to Mesopotamian civilization."
+    },
+    {
+      "id": 704,
+      "layer": "ch",
+      "dateBP": 3475,
+      "name": "Exodus (~1450 BCE)",
+      "description": "Moses leads Israelites from Egypt. Ten Plagues. Red Sea. Torah at Sinai.",
+      "significance": "Some link plagues to Santorini eruption (~1620 BCE). Ipuwer Papyrus describes similar events."
+    },
+    {
+      "id": 705,
+      "layer": "ch",
+      "dateBP": 3000,
+      "name": "King David (~1000 BCE)",
+      "description": "Unites Israel/Judah. Captures Jerusalem. Psalms.",
+      "significance": "Davidic line central to messianic prophecy."
+    },
+    {
+      "id": 706,
+      "layer": "ch",
+      "dateBP": 2985,
+      "name": "Solomon's Temple (~960 BCE)",
+      "description": "First Temple built. Ark of the Covenant in Holy of Holies.",
+      "significance": "480 years from Exodus (1 Kings 6:1). Sacred geometry in dimensions."
+    },
+    {
+      "id": 707,
+      "layer": "ch",
+      "dateBP": 2612,
+      "name": "Babylonian Exile (586 BCE)",
+      "description": "Nebuchadnezzar destroys Temple. Jews exiled to Babylon ~70 years.",
+      "significance": "In Babylon, Jews encountered Sumerian texts. Genesis may share sources with Babylonian accounts."
+    },
+    {
+      "id": 708,
+      "layer": "ch",
+      "dateBP": 2225,
+      "name": "Book of Enoch (~200 BCE)",
+      "description": "Describes Watchers descending, teaching forbidden knowledge, mating with humans. Found in Dead Sea Scrolls.",
+      "significance": "Most direct parallel to Anunnaki/gods-descending theme across cultures."
+    },
+    {
+      "id": 709,
+      "layer": "ch",
+      "dateBP": 2029,
+      "name": "Birth of Jesus (~4 BCE)",
+      "description": "Born in Bethlehem. Visited by Magi. The Incarnation.",
+      "significance": "Coincides with Age of Pisces. Early Christians used fish (ichthys) symbol."
+    },
+    {
+      "id": 710,
+      "layer": "ch",
+      "dateBP": 1995,
+      "name": "Crucifixion & Resurrection (~30 CE)",
+      "description": "Crucified under Pilate. Christians believe rose on third day.",
+      "significance": "Death-and-rebirth motif found across all traditions."
+    },
+    {
+      "id": 711,
+      "layer": "ch",
+      "dateBP": 1925,
+      "name": "Revelation Written (~95 CE)",
+      "description": "John's apocalyptic vision. Seven seals, trumpets. Final battle. New heaven and earth.",
+      "significance": "Mirrors Hindu Pralaya, Norse Ragnar\u00f6k, Aztec Five Suns. May encode precessional knowledge."
+    },
+    {
+      "id": 800,
+      "layer": "cn",
+      "dateBP": 6700,
+      "name": "Fuxi & N\u00fcwa (Mythological)",
+      "description": "First rulers. Fuxi invented bagua/writing. N\u00fcwa repaired broken sky after cosmic catastrophe, created humans from clay.",
+      "significance": "Sky-repair after flood parallels many myths. Clay creation echoes Sumerian and Genesis."
+    },
+    {
+      "id": 801,
+      "layer": "cn",
+      "dateBP": 4725,
+      "name": "Yellow Emperor Huangdi (~2697 BCE)",
+      "description": "Founded Chinese civilization. Compass, calendar, medicine, silk, governance.",
+      "significance": "The 'civilizer' archetype again \u2014 divine figure teaches technology and order."
+    },
+    {
+      "id": 802,
+      "layer": "cn",
+      "dateBP": 4350,
+      "name": "Great Flood of Yu (~2300 BCE)",
+      "description": "Emperor Yu tamed the Flood via 13 years of dredging. Founded Xia Dynasty.",
+      "significance": "Contemporary with Noah/Sumerian flood accounts. Geological evidence of massive flooding."
+    },
+    {
+      "id": 803,
+      "layer": "cn",
+      "dateBP": 3550,
+      "name": "Shang Dynasty / Oracle Bones (~1600 BCE)",
+      "description": "First confirmed dynasty. Oracle bone divination. Bronze ritual vessels.",
+      "significance": "Oracle bone script is earliest Chinese writing."
+    },
+    {
+      "id": 804,
+      "layer": "cn",
+      "dateBP": 3100,
+      "name": "I Ching (~1000 BCE)",
+      "description": "King Wen's 64 hexagrams encode binary system of cosmic change.",
+      "significance": "64 hexagrams map to 64 DNA codons. Binary system predates Leibniz by millennia."
+    },
+    {
+      "id": 805,
+      "layer": "cn",
+      "dateBP": 2575,
+      "name": "Confucius (551-479 BCE)",
+      "description": "Philosopher establishing ren (benevolence), li (ritual), filial piety.",
+      "significance": "Active during Axial Age alongside Buddha and Greek philosophers."
+    },
+    {
+      "id": 806,
+      "layer": "cn",
+      "dateBP": 2550,
+      "name": "Laozi & Daoism (~500 BCE)",
+      "description": "Dao De Jing. Wu wei, harmony with nature, cyclical Dao.",
+      "significance": "Daoist cycles parallel Hindu Yugas. Dao produces one, one produces two..."
+    },
+    {
+      "id": 807,
+      "layer": "cn",
+      "dateBP": 2270,
+      "name": "Qin Shi Huang (221 BCE)",
+      "description": "Unified China. Standardized writing/measures. Great Wall. Terracotta Army.",
+      "significance": "8,000+ terracotta figures \u2014 among history's most ambitious constructions."
+    },
+    {
+      "id": 808,
+      "layer": "cn",
+      "dateBP": 1958,
+      "name": "Buddhism Arrives in China (~67 CE)",
+      "description": "Emperor Ming sends envoys to India. White Horse Temple founded.",
+      "significance": "Created synthesis with Daoism producing Chan (Zen) Buddhism."
+    },
+    {
+      "id": 900,
+      "layer": "is",
+      "dateBP": 1455,
+      "name": "Prophet Muhammad Born (~570 CE)",
+      "description": "Born in Mecca. Orphaned young. Known as al-Amin (trustworthy).",
+      "significance": "Final prophet in lineage from Adam through Abraham, Moses, Jesus."
+    },
+    {
+      "id": 901,
+      "layer": "is",
+      "dateBP": 1415,
+      "name": "First Revelation (~610 CE)",
+      "description": "Jibril appears in Cave of Hira. 'Iqra!' Quran revealed over 23 years.",
+      "significance": "Quran references biblical figures, positioning as final revelation in same lineage."
+    },
+    {
+      "id": 902,
+      "layer": "is",
+      "dateBP": 1403,
+      "name": "Hijra / Islamic Calendar (622 CE)",
+      "description": "Migration Mecca\u2192Medina. First ummah established. Year 1 AH.",
+      "significance": "Beginning of Islamic civilizational project."
+    },
+    {
+      "id": 903,
+      "layer": "is",
+      "dateBP": 1363,
+      "name": "Islamic Golden Age (~661 CE)",
+      "description": "Umayyad/Abbasid caliphates preserve Greek, Persian, Indian knowledge. Al-Khwarizmi, Ibn al-Haytham, Avicenna.",
+      "significance": "Without Islamic preservation of Greek texts, European Renaissance may not have occurred."
+    },
+    {
+      "id": 904,
+      "layer": "is",
+      "dateBP": 1195,
+      "name": "House of Wisdom (~830 CE)",
+      "description": "Bayt al-Hikma under al-Ma'mun. Greatest library/translation center. Hindu-Arabic numerals transmitted.",
+      "significance": "Zero, algebra, optics synthesized here and later transmitted to Europe."
+    },
+    {
+      "id": 905,
+      "layer": "is",
+      "dateBP": 4200,
+      "name": "Quranic: Flood of Nuh",
+      "description": "Sura 11/71. Nuh warns people 950 years. Flood. Ark on Mount Judi (not Ararat).",
+      "significance": "Shares structure with Genesis/Gilgamesh but unique details."
+    },
+    {
+      "id": 906,
+      "layer": "is",
+      "dateBP": 4025,
+      "name": "Quranic: Ibrahim (Abraham)",
+      "description": "In 25 suras. Built Kaaba with Ismail. Survived Nimrod's fire.",
+      "significance": "Kaaba as Abrahamic foundation connects Mecca to oldest Mesopotamian traditions."
+    },
+    {
+      "id": 907,
+      "layer": "is",
+      "dateBP": 3475,
+      "name": "Quranic: Musa (Moses)",
+      "description": "Most mentioned prophet (136 times). Exodus, Pharaoh, Sinai all appear.",
+      "significance": "Quran positions in continuity with Torah and Gospel."
+    },
+    {
+      "id": 1000,
+      "layer": "az",
+      "dateBP": 23000,
+      "name": "First Sun: Nahui Ocelotl (Jaguar Sun)",
+      "description": "Aztec cosmology: The first world age, ruled by Tezcatlipoca. Destroyed when jaguars devoured the people. Giants inhabited this world.",
+      "significance": "The Five Suns cycle mirrors Hindu Yugas \u2014 multiple world ages, each destroyed differently. Giants parallel the Nephilim, Titans, and Vedic Asuras."
+    },
+    {
+      "id": 1001,
+      "layer": "az",
+      "dateBP": 18000,
+      "name": "Second Sun: Nahui Ehecatl (Wind Sun)",
+      "description": "Ruled by Quetzalcoatl. Destroyed by hurricanes. Survivors became monkeys.",
+      "significance": "Wind destruction parallels Vedic Pralaya accounts and the Younger Dryas wind/climate shifts."
+    },
+    {
+      "id": 1002,
+      "layer": "az",
+      "dateBP": 13000,
+      "name": "Third Sun: Nahui Quiahuitl (Rain of Fire Sun)",
+      "description": "Ruled by Tlaloc. Destroyed by a rain of fire. Survivors became birds.",
+      "significance": "Rain of fire parallels the Younger Dryas impact hypothesis (12,800 BP) \u2014 airbursts, nanodiamonds, widespread fires. Date overlaps remarkably."
+    },
+    {
+      "id": 1003,
+      "layer": "az",
+      "dateBP": 9000,
+      "name": "Fourth Sun: Nahui Atl (Water Sun)",
+      "description": "Ruled by Chalchiuhtlicue. Destroyed by a great flood lasting 52 years. Survivors became fish. The sky collapsed.",
+      "significance": "The flood sun. 52 is a sacred Mesoamerican cycle number. The sky collapsing parallels Chinese N\u00fcwa repairing the sky and Norse world-tree shaking."
+    },
+    {
+      "id": 1004,
+      "layer": "az",
+      "dateBP": 5125,
+      "name": "Fifth Sun Begins (3114 BCE / Long Count)",
+      "description": "Current world age, created at Teotihuac\u00e1n. The gods sacrificed themselves to set the sun in motion. Began August 11, 3114 BCE in the Long Count calendar.",
+      "significance": "CRITICAL: 3114 BCE is within 12 years of the Hindu Kali Yuga start (3102 BCE). Two traditions on opposite sides of the world mark nearly the same date as the beginning of the current age."
+    },
+    {
+      "id": 1005,
+      "layer": "az",
+      "dateBP": 3200,
+      "name": "Olmec Civilization Emerges",
+      "description": "The 'mother culture' of Mesoamerica. Colossal heads, writing, Long Count calendar, sophisticated astronomy. Appear suddenly with no developmental precursors.",
+      "significance": "Like G\u00f6bekli Tepe and Sumerian civilization \u2014 appears fully formed. The Olmec inherited the Long Count from an earlier source."
+    },
+    {
+      "id": 1006,
+      "layer": "az",
+      "dateBP": 2025,
+      "name": "Teotihuac\u00e1n at Peak",
+      "description": "The 'place where the gods were made.' Pyramid of the Sun, Pyramid of the Moon, Avenue of the Dead. Population ~125,000.",
+      "significance": "The Aztecs found it already ancient and abandoned. They did NOT build it. The name itself says the gods were created here, not humans."
+    },
+    {
+      "id": 1007,
+      "layer": "az",
+      "dateBP": 1500,
+      "name": "Classic Maya Peak",
+      "description": "Palenque, Tikal, Cop\u00e1n. Sophisticated astronomy tracking Venus, Mars, lunar cycles. Predicted eclipses centuries ahead.",
+      "significance": "Maya astronomical precision rivals modern calculations. Their Venus tables are accurate to 2 hours over 500 years."
+    },
+    {
+      "id": 1008,
+      "layer": "az",
+      "dateBP": 4000,
+      "name": "Quetzalcoatl / Kukulkan / Viracocha",
+      "description": "The feathered serpent god \u2014 white-skinned, bearded teacher who arrived from the sea, taught astronomy, agriculture, architecture, then departed promising to return.",
+      "significance": "The 'civilizer god' archetype across ALL Mesoamerican cultures. Parallels Thoth, Enki, Oannes. Described as physically different from the native population."
+    },
+    {
+      "id": 1009,
+      "layer": "az",
+      "dateBP": 2600,
+      "name": "Popol Vuh Cosmology",
+      "description": "Mayan creation epic: gods created multiple humanities. First from clay (failed), then wood (destroyed by flood), then maize (succeeded). Current is the fourth creation.",
+      "significance": "Clay creation parallels Genesis, Sumerian, and Chinese accounts. Multiple failed creations parallel Hindu Yugas and Aztec Suns. Maize = specific agricultural knowledge."
+    },
+    {
+      "id": 1100,
+      "layer": "no",
+      "dateBP": 3000,
+      "name": "Norse Cosmogony: Ginnungagap",
+      "description": "Before creation: the void (Ginnungagap) between fire (Muspelheim) and ice (Niflheim). Where they met, the giant Ymir formed from melting ice. The gods killed Ymir and built the world from his body.",
+      "significance": "Creation from primordial chaos mirrors Genesis, Vedic Nasadiya Sukta, and Egyptian Nun. The fire-ice duality parallels the Hindu Agni-Soma dynamic."
+    },
+    {
+      "id": 1101,
+      "layer": "no",
+      "dateBP": 3000,
+      "name": "Yggdrasil: The World Tree",
+      "description": "The cosmic ash tree connecting nine worlds. Three roots reach to Hel, the frost giants, and the gods. Nidhogg gnaws the roots. The eagle sits atop.",
+      "significance": "The world tree appears in Vedic (Ashvattha), Mayan (Ceiba/Wacah Chan), and Siberian shamanic traditions. A universal cosmic axis connecting realms."
+    },
+    {
+      "id": 1102,
+      "layer": "no",
+      "dateBP": 3000,
+      "name": "Ragnar\u00f6k: The Twilight of the Gods",
+      "description": "Prophesied end of the current age. Fimbulwinter (3 successive winters with no summer). The world serpent J\u00f6rmungandr rises. Gods and giants battle. The sun is swallowed. The world sinks into the sea. Then it rises again, renewed.",
+      "significance": "CRITICAL PARALLEL: 3 winters = climate catastrophe (Younger Dryas?). World sinks into sea = flood. Serpent rising = geomagnetic pole shift? World reborn = cyclical destruction/renewal identical to Hindu Pralaya, Aztec Suns, and Mayan Popol Vuh."
+    },
+    {
+      "id": 1103,
+      "layer": "no",
+      "dateBP": 3000,
+      "name": "Odin's Self-Sacrifice for Knowledge",
+      "description": "Odin hung himself on Yggdrasil for 9 nights, pierced by his own spear, to gain the runes (cosmic knowledge). He also sacrificed an eye at Mimir's Well for wisdom.",
+      "significance": "The god sacrificing himself for knowledge parallels Prometheus bringing fire, the Watchers teaching forbidden knowledge, and Quetzalcoatl's self-sacrifice to create the Fifth Sun."
+    },
+    {
+      "id": 1104,
+      "layer": "no",
+      "dateBP": 3000,
+      "name": "Valhalla: 432,000 Warriors",
+      "description": "In the Prose Edda: Valhalla has 540 doors, and 800 warriors march through each door to fight at Ragnar\u00f6k. 540 \u00d7 800 = 432,000.",
+      "significance": "THE NUMBER APPEARS AGAIN. 432,000 \u2014 identical to the Kali Yuga duration, the Babylonian pre-flood king list total, and a precessional subdivision. Norse, Hindu, and Babylonian traditions independently encoding the same number."
+    },
+    {
+      "id": 1105,
+      "layer": "no",
+      "dateBP": 2800,
+      "name": "Norse Flood: Bergelmir",
+      "description": "When the gods killed Ymir, his blood caused a flood that drowned all frost giants except Bergelmir and his wife, who escaped in a hollowed tree trunk (a boat).",
+      "significance": "Another flood narrative with survivors in a vessel. Bergelmir = Norse Noah/Manu/Utnapishtim."
+    },
+    {
+      "id": 1106,
+      "layer": "no",
+      "dateBP": 1000,
+      "name": "Viking Age (~1025 CE)",
+      "description": "Norse seafarers reach Iceland, Greenland, and Vinland (North America) 500 years before Columbus. Astronomical navigation using sunstones and star knowledge.",
+      "significance": "The Norse were the last major European culture to retain pre-Christian cosmic cycle mythology before Christianization erased much of it."
+    },
+    {
+      "id": 1107,
+      "layer": "no",
+      "dateBP": 2200,
+      "name": "Asgard & the Bifr\u00f6st Bridge",
+      "description": "Home of the gods, connected to Midgard (Earth) by the rainbow bridge Bifr\u00f6st. Heimdallr guards the bridge and will sound the Gjallarhorn at Ragnar\u00f6k.",
+      "significance": "The rainbow bridge between worlds parallels the Vedic deva-yana (path of the gods), the Mayan vision serpent connecting sky and earth, and Jacob's Ladder in Genesis."
+    },
+    {
+      "id": 1200,
+      "layer": "dk",
+      "dateBP": 5300,
+      "name": "Earliest Baal Worship (~3300 BCE)",
+      "description": "First references to Ba'al in Mesopotamia at Abu Salabikh. Originally a title ('Lord') for the storm/fertility god Hadad. Worship spread across Canaan, Phoenicia, and the entire Mediterranean.",
+      "significance": "Baal represents the inversion of the civilizer archetype \u2014 where Apkallu and Rishis taught freely, Baal's cult demanded sacrifice. Became the primary rival to Yahweh worship."
+    },
+    {
+      "id": 1201,
+      "layer": "dk",
+      "dateBP": 4500,
+      "name": "Moloch / Molekh Cult Origins",
+      "description": "Moloch (from Hebrew melech, 'king') associated with child sacrifice by fire. Leviticus 18:21: 'Do not allow any of your children to be offered to Molech.' Origins in Canaanite/Ammonite Bronze Age religion.",
+      "significance": "Ritualized child sacrifice to ensure divine favor persisted for over 2,000 years. The cult represents perhaps the darkest thread in the ancient world."
+    },
+    {
+      "id": 1202,
+      "layer": "dk",
+      "dateBP": 3425,
+      "name": "Baal Cycle Texts (Ugarit ~1400 BCE)",
+      "description": "Tablets from Ras Shamra: Baal defeats Yamm (chaos-sea), is killed by Mot (death god), then resurrects. His cult involves blood sacrifice and ritual prostitution.",
+      "significance": "Mirrors and inverts Osiris, Dumuzi/Tammuz resurrection myths. The death-rebirth pattern is universal but here weaponized for priestly power."
+    },
+    {
+      "id": 1203,
+      "layer": "dk",
+      "dateBP": 2900,
+      "name": "Jezebel & State Baal Worship (~875 BCE)",
+      "description": "Queen Jezebel installed 450 prophets of Baal and 400 of Asherah in Israel as state religion. Prophet Elijah's contest on Mount Carmel (1 Kings 18).",
+      "significance": "The Bible's most dramatic confrontation between Yahweh and dark cults. Jezebel represents organized, state-sponsored occult religion."
+    },
+    {
+      "id": 1204,
+      "layer": "dk",
+      "dateBP": 2825,
+      "name": "Tophet of Jerusalem / Gehenna",
+      "description": "Israelites sacrificed children to Baal/Moloch in the Valley of Ben Hinnom (Ge-Hinnom). Condemned by Jeremiah: 'They built high places of Baal to burn children in fire' (Jer 19:5).",
+      "significance": "Gehenna \u2014 the child sacrifice valley \u2014 became the Hebrew/Christian word for Hell. The physical location of ritualized evil became synonymous with eternal damnation."
+    },
+    {
+      "id": 1205,
+      "layer": "dk",
+      "dateBP": 2830,
+      "name": "Carthage Tophet Established (~800 BCE)",
+      "description": "Phoenician colonists established Carthage's Tophet \u2014 open-air sanctuary where infants cremated as offerings to Baal Hammon and Tanit. 20,000+ urns discovered. Operated until Rome destroyed Carthage, 146 BCE.",
+      "significance": "Oxford (2014): 'overwhelming' evidence of systematic child sacrifice. Mostly infants under 3 months. Some scholars suggest founders LEFT Phoenicia because their practices were rejected at home."
+    },
+    {
+      "id": 1206,
+      "layer": "dk",
+      "dateBP": 4800,
+      "name": "Set / Seth \u2014 Lord of Chaos (Egypt)",
+      "description": "Egyptian god of chaos, storms, desert. Murdered and dismembered his brother Osiris. Associated with red, desert, violent storms. Worshipped from the Predynastic period.",
+      "significance": "The original 'adversary' figure, predating Satan by millennia. Yet also protector of Ra against chaos serpent Apophis \u2014 showing the duality of dark forces."
+    },
+    {
+      "id": 1207,
+      "layer": "dk",
+      "dateBP": 4000,
+      "name": "Lilith \u2014 Night Demon Origins",
+      "description": "Appears in Sumerian 'Huluppu-Tree' (~2000 BCE), Babylonian demonology, later Jewish Kabbalah. Winged female demon. In Kabbalistic tradition, Adam's first wife who refused submission.",
+      "significance": "The suppressed feminine divine turned demonic. Her evolution tracks how goddess worship was demonized as patriarchal monotheism rose."
+    },
+    {
+      "id": 1208,
+      "layer": "dk",
+      "dateBP": 2700,
+      "name": "King Manasseh's Abominations (~697 BCE)",
+      "description": "Judah's most evil king (2 Kings 21). Rebuilt Baal altars, made Asherah poles, practiced sorcery, passed his son through fire, consulted mediums. 55-year reign.",
+      "significance": "Peak of organized dark worship within Israel. Placed occult idols inside Solomon's Temple \u2014 the holiest site in Judaism."
+    },
+    {
+      "id": 1209,
+      "layer": "dk",
+      "dateBP": 2400,
+      "name": "Carthage Sacrifice at Peak (~400-200 BCE)",
+      "description": "Tophet's densest layer. ~20,000 urns in 200 years. Proportion of lamb substitutes DECREASED over time \u2014 more human children, fewer animal substitutes as practice continued.",
+      "significance": "Escalation pattern: as practice normalized, the substitute option diminished. The cult demanded increasing human sacrifice. Rome ended it in 146 BCE."
+    },
+    {
+      "id": 1210,
+      "layer": "dk",
+      "dateBP": 3700,
+      "name": "Inanna/Ishtar's Descent to Underworld",
+      "description": "Goddess descends through 7 gates, stripped at each, killed by sister Ereshkigal, resurrected after 3 days. Must send a substitute \u2014 chooses consort Dumuzi.",
+      "significance": "Oldest written underworld journey. 7 gates, stripping, 3-day resurrection appear in later mystery traditions. 'Sending a substitute' feeds into sacrifice cults."
+    },
+    {
+      "id": 1211,
+      "layer": "dk",
+      "dateBP": 2350,
+      "name": "Greek Mystery Cults: Eleusis & Dionysus",
+      "description": "Eleusinian Mysteries (~600 BCE): death-rebirth rituals with sacred drink (kykeon). Dionysian mysteries: ecstatic trance, dismemberment symbolism (sparagmos), ritual consumption.",
+      "significance": "Bridged Near Eastern dark traditions and later Western occultism. Elements survived in Gnosticism, Hermeticism, Renaissance occult practice."
+    },
+    {
+      "id": 1212,
+      "layer": "dk",
+      "dateBP": 2600,
+      "name": "Persian Ahriman / Angra Mainyu (~600 BCE)",
+      "description": "Zoroastrian cosmic adversary opposing Ahura Mazda (truth/light). Introduced cosmic dualism: eternal war between good and evil.",
+      "significance": "Directly influenced Jewish, Christian, Islamic concepts of Satan/Iblis. Before Persian contact during Babylonian Exile, Judaism had no developed Devil figure. Ahriman is the template."
+    },
+    {
+      "id": 1213,
+      "layer": "dk",
+      "dateBP": 1575,
+      "name": "Beelzebub in Christian Demonology (~450 CE)",
+      "description": "Baal-Zebub ('Lord of the Flies') from Philistine Ekron transformed into prince of demons, sometimes equated with Satan. Canaanite storm god became chief demon.",
+      "significance": "Conquered religions' deities become the conquerors' devils. This pattern repeats globally \u2014 indigenous gods become demons under new dominant religions."
+    },
+    {
+      "id": 1214,
+      "layer": "dk",
+      "dateBP": 5500,
+      "name": "Azazel & the Fallen Watchers",
+      "description": "In Enoch, Azazel leads fallen Watchers who taught humans metallurgy, weaponry, cosmetics. In Leviticus 16, a goat for Azazel bears the people's sins into the wilderness.",
+      "significance": "Bridges the Watcher tradition with sacrifice cults. Same 'forbidden knowledge' as Prometheus and Quetzalcoatl, but here the knowledge itself is framed as sin."
+    },
+    {
+      "id": 1215,
+      "layer": "dk",
+      "dateBP": 3350,
+      "name": "Dagon \u2014 Philistine Fish God",
+      "description": "Chief Philistine deity. Half-man, half-fish. Temple at Gaza (Samson), temple at Ashdod (Ark). Idol fell before the Ark of the Covenant.",
+      "significance": "Fish-man imagery parallels Sumerian Oannes/Apkallu \u2014 the civilizer from the sea. Same archetype, but in Biblical framing Dagon is the adversary."
+    },
+    {
+      "id": 1216,
+      "layer": "dk",
+      "dateBP": 850,
+      "name": "Hermetic & Alchemical Traditions (~1200 CE)",
+      "description": "Medieval transmission of Egyptian-Greco-Roman occult knowledge via Arabic translations. Emerald Tablet, Corpus Hermeticum. 'As above, so below.'",
+      "significance": "Hermeticism preserved ancient precessional knowledge in coded form. 'As above, so below' IS the precession observation \u2014 celestial patterns reflected in earthly events."
+    },
+    {
+      "id": 1217,
+      "layer": "dk",
+      "dateBP": 3550,
+      "name": "Asherah Poles & Sacred Groves",
+      "description": "Asherah \u2014 Canaanite mother goddess, consort of El (and sometimes Baal). Worshipped via carved poles or living trees planted at high places. Repeatedly condemned and destroyed by Israelite reformers.",
+      "significance": "Asherah may have been worshipped alongside Yahweh in early Israel. Inscriptions from Kuntillet Ajrud (~800 BCE) read 'Yahweh and his Asherah' \u2014 suggesting the Israelite God once had a consort."
+    },
+    {
+      "id": 1300,
+      "layer": "at",
+      "dateBP": 11600,
+      "name": "Atlantis: Plato's Date (Timaeus)",
+      "description": "Plato's dialogue Timaeus (360 BCE): Egyptian priest at Sais tells Solon that Atlantis sank 9,000 years before Solon's visit (~600 BCE) = ~9,600 BCE / 11,600 BP. A great island civilization 'beyond the Pillars of Hercules' destroyed by earthquakes and floods in a single day and night.",
+      "significance": "11,600 BP = the exact date the Younger Dryas ends and the Holocene begins. Plato's date coincides precisely with the most catastrophic climate transition in human memory. Either Plato invented this date, or the Egyptian priests preserved a real chronology."
+    },
+    {
+      "id": 1301,
+      "layer": "at",
+      "dateBP": 11600,
+      "name": "Atlantis: Advanced Civilization (Critias)",
+      "description": "Plato's Critias describes Atlantis in detail: concentric rings of water and land, advanced metallurgy (orichalcum), irrigation systems, monumental architecture, a powerful navy, and a confederation of kings. Population in the millions. Waged war against proto-Athens before destruction.",
+      "significance": "The level of technological detail \u2014 irrigation, alloys, urban planning \u2014 matches no known civilization at 9,600 BCE. Either Plato projected his own era backward, or the account describes a real pre-Younger Dryas civilization now lost to sea level rise."
+    },
+    {
+      "id": 1302,
+      "layer": "at",
+      "dateBP": 12000,
+      "name": "Atlantis: The Richat Structure Hypothesis",
+      "description": "The Eye of the Sahara (Richat Structure, Mauritania) matches Plato's description: concentric rings, correct dimensions (~23.5km vs Plato's ~22km), located in NW Africa. The Sahara was green with rivers until ~5,900 BP. Mountains to the north, opening to the south toward the sea.",
+      "significance": "If the Sahara was once fertile with navigable rivers (which geology confirms), the Richat sits exactly where Plato described \u2014 south of the Atlas Mountains, opening toward what was then a vast waterway. The site has never been archaeologically excavated."
+    },
+    {
+      "id": 1303,
+      "layer": "at",
+      "dateBP": 38000,
+      "name": "Thoth the Atlantean (Emerald Tablets)",
+      "description": "The Emerald Tablets (attributed date ~36,000 BCE+) describe Thoth as an Atlantean priest-king who ruled for 16,000 years. After Atlantis sank, he led survivors to Egypt, built the Great Pyramid as a repository for Atlantean knowledge, and established the Halls of Amenti beneath it.",
+      "significance": "The Emerald Tablets claim Thoth built the Great Pyramid using 'the power that overcomes Earth force' (anti-gravity). The narrative connects Atlantis \u2192 Egypt \u2192 Pyramid directly, with the pyramid as a knowledge vault, not a tomb."
+    },
+    {
+      "id": 1304,
+      "layer": "at",
+      "dateBP": 7025,
+      "name": "Thoth as Egyptian God (~5000 BCE+)",
+      "description": "Thoth (Djehuty) worshipped from at least the Pre-Dynastic Period. God of wisdom, writing, magic, the moon, and the judgment of the dead. Credited with inventing hieroglyphics, the 365-day calendar, mathematics, and astronomy. Depicted as ibis-headed or as a baboon.",
+      "significance": "Thoth is credited with writing 42 books encoding all knowledge of the universe. The Egyptians attributed their entire system of knowledge to him \u2014 suggesting they themselves believed it came from a prior source."
+    },
+    {
+      "id": 1305,
+      "layer": "at",
+      "dateBP": 2175,
+      "name": "Hermes Trismegistus (Thrice-Great)",
+      "description": "Syncretic figure merging Egyptian Thoth and Greek Hermes in Ptolemaic Egypt (3rd-1st century BCE). Author of the Hermetica \u2014 philosophical, alchemical, and astrological texts. Core teaching: 'As above, so below.'",
+      "significance": "'As above, so below' IS the precessional observation \u2014 celestial patterns reflected in earthly events. The entire framework of this timeline validates this principle. Hermes Trismegistus is the thread connecting Egyptian, Greek, Arab, and Renaissance esoteric traditions."
+    },
+    {
+      "id": 1306,
+      "layer": "at",
+      "dateBP": 1225,
+      "name": "Emerald Tablet (Earliest Written ~800 CE)",
+      "description": "Earliest documented version in the Arabic 'Kitab Sirr al-Khaliqa' (Book of the Secret of Creation) attributed to Balinas/Apollonius of Tyana, 6th-8th century CE. Translated to Latin by Hugo of Santalla in the 12th century. Later translated by Roger Bacon, Isaac Newton, and others.",
+      "significance": "The Emerald Tablet's core text is remarkably compact yet encodes a complete cosmological system. Newton's translation survives in King's College Library, Cambridge \u2014 demonstrating that the greatest scientific mind in history took it seriously enough to translate personally."
+    },
+    {
+      "id": 1307,
+      "layer": "at",
+      "dateBP": 2475,
+      "name": "Herodotus Visits Egypt (~450 BCE)",
+      "description": "The 'Father of History' visits Egypt and records detailed accounts. Notes that Egyptian priests told him their records went back 11,340 years and named 341 generations of kings before him \u2014 far predating Greek history.",
+      "significance": "Egyptian priests consistently claimed their civilization was far older than Greeks believed. The 11,340 years before Herodotus (~11,790 BP) reaches back to the Younger Dryas \u2014 the same period as Plato's Atlantis date."
+    },
+    {
+      "id": 1308,
+      "layer": "at",
+      "dateBP": 2475,
+      "name": "Herodotus: The Labyrinth of Egypt",
+      "description": "Herodotus (Histories II.148): 'This I have actually seen, a work beyond words. Even the pyramids are beyond words... yet the labyrinth surpasses even the pyramids.' Describes 3,000 rooms (1,500 above, 1,500 below ground), walls covered in hieroglyphs, passages that were 'an unending marvel.' He was denied entry to the underground chambers \u2014 told they contained the burial vaults of the original builder-kings and sacred crocodiles.",
+      "significance": "Herodotus describes a structure surpassing the pyramids that he personally visited. The 2008 Mataha expedition using ground-penetrating radar confirmed a massive underground complex at Hawara matching his description. Egyptian authorities suppressed further investigation citing 'national security.' The underground chambers he was denied access to remain unexplored."
+    },
+    {
+      "id": 1309,
+      "layer": "at",
+      "dateBP": 3825,
+      "name": "Labyrinth of Hawara (Built ~1800 BCE)",
+      "description": "The Egyptian labyrinth at Hawara, built by Amenemhat III (12th Dynasty). Originally ~385m x 158m \u2014 large enough to contain the temples of Karnak and Luxor combined. Strabo, Diodorus, Pliny, and Pomponius Mela all described it. Mostly quarried in antiquity, but underground sections may survive intact.",
+      "significance": "Five independent ancient authors described this structure over 500 years. The 2008 GPR survey confirmed underground anomalies matching their accounts. Petrie identified megalithic foundations in the 1880s but didn't fully excavate. What lies beneath has never been properly investigated."
+    },
+    {
+      "id": 1310,
+      "layer": "at",
+      "dateBP": 4700,
+      "name": "Book of Thoth (Legendary)",
+      "description": "Egyptian tradition: Thoth wrote 42 books (or tablets) encoding all knowledge \u2014 astronomy, mathematics, medicine, magic, the afterlife, and the laws of the universe. The Book of Thoth was said to grant the reader power over nature, the ability to understand animals, and to perceive the gods directly.",
+      "significance": "The 42 books parallel the 42 Assessors in the Hall of Ma'at (judgment of the dead) and the 42 nomes of Egypt. If Thoth represents a pre-flood knowledge tradition, these '42 books' may be a library of Atlantean science encoded in Egyptian religion."
+    },
+    {
+      "id": 1311,
+      "layer": "at",
+      "dateBP": 2375,
+      "name": "Plato's Timaeus & Critias (360 BCE)",
+      "description": "Plato writes the Atlantis dialogues. His source: the Athenian statesman Solon, who visited the Egyptian temple at Sais (~590 BCE) and was told the Atlantis history by priests who read it from their own records. The account was passed through Solon's family to Plato's ancestor Critias.",
+      "significance": "The chain of transmission is specific: Egyptian temple records \u2192 Solon \u2192 Dropides \u2192 Critias the Elder \u2192 Critias the Younger \u2192 Plato. This is not presented as myth but as history, with Critias explicitly saying 'the story is a strange one, but Solon vouched for its truth.'"
+    },
+    {
+      "id": 1400,
+      "layer": "e",
+      "dateBP": 200000,
+      "name": "Mitochondrial Eve (~200K BP)",
+      "description": "All living humans share a single maternal ancestor in Africa ~200,000 years ago.",
+      "significance": "Genetic bottlenecks cluster around geomagnetic events and climate catastrophes."
+    },
+    {
+      "id": 1401,
+      "layer": "e",
+      "dateBP": 275000,
+      "name": "Y-Chromosomal Adam (~275K BP)",
+      "description": "All living men share a single paternal ancestor ~275,000 years ago.",
+      "significance": "Male lineage bottleneck was more severe. Gap between Adam and Eve timings is significant."
+    },
+    {
+      "id": 1402,
+      "layer": "e",
+      "dateBP": 74000,
+      "name": "Toba Genetic Bottleneck",
+      "description": "Human population crashed to 3,000-10,000 breeding pairs after Toba eruption.",
+      "significance": "Volcanic winter + geomagnetic weakening may explain the severity."
+    },
+    {
+      "id": 1403,
+      "layer": "e",
+      "dateBP": 11500,
+      "name": "Neolithic Founder Crops",
+      "description": "Agriculture appears independently in 7+ regions within 500 years of Younger Dryas end.",
+      "significance": "Simultaneous independent invention across unconnected regions \u2014 unless knowledge was seeded."
+    },
+    {
+      "id": 1404,
+      "layer": "e",
+      "dateBP": 45000,
+      "name": "Denisova Cave: Three Species",
+      "description": "Homo sapiens, Neanderthals, and Denisovans coexisted in the same cave. First-gen hybrid found.",
+      "significance": "The 'gods mating with humans' motif may encode memories of interspecies contact."
+    },
+    {
+      "id": 1405,
+      "layer": "cu",
+      "dateBP": 65000,
+      "name": "Aboriginal Australians Arrive",
+      "description": "Oldest continuous culture. Maritime technology required. Oral traditions preserve 7,000+ year memories.",
+      "significance": "65,000 years of continuous memory \u2014 the longest unbroken tradition in the dataset."
+    },
+    {
+      "id": 1406,
+      "layer": "cu",
+      "dateBP": 37000,
+      "name": "Aboriginal Memory: Tower Hill Eruption",
+      "description": "Oral tradition describes volcanic eruption geologically confirmed at 37,000 BP.",
+      "significance": "Proves ancient oral traditions CAN faithfully transmit events across immense timescales."
+    },
+    {
+      "id": 1407,
+      "layer": "s",
+      "dateBP": 5000,
+      "name": "Hypogeum of Malta: 110Hz Resonance",
+      "description": "Oracle Chamber resonates at 110Hz. Same frequency found in Newgrange, Wayland's Smithy, other Neolithic sites.",
+      "significance": "At 110Hz brain activity shifts from language to emotional processing. Shared acoustic knowledge across sites."
+    },
+    {
+      "id": 1408,
+      "layer": "s",
+      "dateBP": 4570,
+      "name": "Great Pyramid: Acoustic Properties",
+      "description": "King's Chamber resonates at specific frequencies. Sarcophagus at ~117Hz. Standing wave patterns.",
+      "significance": "Combined with Malta/Newgrange/British cairns, a shared acoustic engineering knowledge tradition emerges."
+    },
+    {
+      "id": 1409,
+      "layer": "s",
+      "dateBP": 2100,
+      "name": "Chich\u00e9n Itz\u00e1: Chirp Echo",
+      "description": "Clap echo matches quetzal bird call. Staircase is acoustic diffraction grating.",
+      "significance": "Deliberately engineered acoustic phenomenon. Combined with equinox shadow \u2014 both visual and sonic encoding."
+    },
+    {
+      "id": 1500,
+      "layer": "cl",
+      "dateBP": 34000000,
+      "name": "Antarctica Freezes (34Ma)",
+      "description": "Temperate rainforest \u2192 ice desert. Drake Passage opens, Circumpolar Current forms.",
+      "significance": "Polar position alone doesn't cause glaciation. CO2 and ocean circulation are the triggers."
+    },
+    {
+      "id": 1501,
+      "layer": "at",
+      "dateBP": 537,
+      "name": "Piri Reis Map (1513 CE)",
+      "description": "Ottoman map from 20+ sources. Controversial southern landmass \u2014 Antarctica debate.",
+      "significance": "If it shows Antarctica, the source maps must predate any known exploration. Debate open."
+    },
+    {
+      "id": 1502,
+      "layer": "at",
+      "dateBP": 475,
+      "name": "Oronteus Finaeus Map (1531 CE)",
+      "description": "French map showing Terra Australis with rivers and mountains.",
+      "significance": "Multiple 16th C maps show detailed southern continent \u2014 where did the source data come from?"
+    },
+    {
+      "id": 1503,
+      "layer": "g",
+      "dateBP": 790000000,
+      "name": "True Polar Wander",
+      "description": "Physical shift of Earth's entire crust relative to spin axis. Documented in geological record.",
+      "significance": "TPW moves actual landmasses relative to rotation axis. Distinct from precession and magnetic wandering."
+    },
+    {
+      "id": 1504,
+      "layer": "g",
+      "dateBP": 84000000,
+      "name": "Late Cretaceous TPW (~84Ma)",
+      "description": "~12\u00b0 shift over ~5 million years. Redistributed continents relative to climate zones.",
+      "significance": "Proves Earth's surface CAN shift relative to spin axis \u2014 slowly, but measurably."
+    },
+    {
+      "id": 1505,
+      "layer": "s",
+      "dateBP": 0,
+      "name": "Antarctica: Sub-Ice Terrain",
+      "description": "Mountains, 400+ subglacial lakes, river systems hidden under ice. No archaeological survey ever conducted.",
+      "significance": "A continent twice the size of Australia has never been archaeologically investigated."
+    },
+    {
+      "id": 1506,
+      "layer": "cu",
+      "dateBP": 12500,
+      "name": "Hapgood's Crust Displacement (1958)",
+      "description": "Theory that Earth's crust shifts over mantle. Einstein wrote supportive foreword.",
+      "significance": "While timescale was wrong, True Polar Wander validates the core mechanism."
+    },
+    {
+      "id": 1600,
+      "layer": "cu",
+      "dateBP": 5500,
+      "name": "Enuma Elish: Marduk Slays Tiamat",
+      "description": "Babylonian creation epic. Tiamat the chaos dragon slain by Marduk.",
+      "significance": "Oldest written dragon-slaying myth. Pattern appears in every tradition."
+    },
+    {
+      "id": 1601,
+      "layer": "cu",
+      "dateBP": 5000,
+      "name": "Egyptian Apophis: Nightly Battle",
+      "description": "Apophis attacks Ra's solar barque every night. Eternal cyclical battle.",
+      "significance": "Cyclical dragon narrative \u2014 serpent regenerates nightly."
+    },
+    {
+      "id": 1602,
+      "layer": "hi",
+      "dateBP": 5000,
+      "name": "Nagas: Serpent Beings",
+      "description": "Semi-divine serpent rulers of Patala. Shesha holds up the universe. Shapeshifters.",
+      "significance": "Most complex serpent mythology. NOT monsters \u2014 wise rulers, dynasty founders."
+    },
+    {
+      "id": 1603,
+      "layer": "cn",
+      "dateBP": 7000,
+      "name": "Chinese Dragon (Long)",
+      "description": "Dragons control water/weather. Fuxi and Nuwa depicted as serpent-bodied. Emperor = Son of Dragon.",
+      "significance": "Chinese dragons are benevolent, unlike Western. Oldest jade dragon ~5000 BCE."
+    },
+    {
+      "id": 1604,
+      "layer": "az",
+      "dateBP": 3000,
+      "name": "Quetzalcoatl: Feathered Serpent",
+      "description": "Serpent deity who taught civilisation. Created humanity from bones and blood.",
+      "significance": "Combines serpent and bird \u2014 unites cosmic realms. Both deity AND civilizer."
+    },
+    {
+      "id": 1605,
+      "layer": "no",
+      "dateBP": 2800,
+      "name": "Jormungandr: World Serpent",
+      "description": "Midgard Serpent encircles the world. Releases tail at Ragnarok.",
+      "significance": "Ouroboros found independently in Egyptian, Greek, Hindu, Aztec traditions."
+    },
+    {
+      "id": 1606,
+      "layer": "ch",
+      "dateBP": 3000,
+      "name": "Leviathan, Eden Serpent, Dragon of Revelation",
+      "description": "Three serpent/dragon beings in the Bible. Seraphim are literally 'fiery serpents'.",
+      "significance": "Serpent is both knowledge-giver (Eden) and adversary (Revelation)."
+    },
+    {
+      "id": 1607,
+      "layer": "cu",
+      "dateBP": 65000,
+      "name": "Rainbow Serpent: World's Oldest Dragon",
+      "description": "Aboriginal serpent deity spanning 65,000+ years. Creates rivers and landscape.",
+      "significance": "If genuinely 65K years old, predates ALL other serpent myths by 55K+ years."
+    },
+    {
+      "id": 1608,
+      "layer": "cu",
+      "dateBP": 2700,
+      "name": "Greek Dragons: Typhon, Python, Ladon",
+      "description": "Multiple serpent/dragon beings. Oracle at Delphi was originally Python's lair.",
+      "significance": "Greek 'drakon' means 'one who sees clearly' \u2014 dragons linked to perception/knowledge."
+    },
+    {
+      "id": 1700,
+      "layer": "p",
+      "dateBP": 5000,
+      "name": "Babylonian Planetary Records",
+      "description": "First systematic planetary tracking. All 5 naked-eye planets. Synodic periods match modern to fractions of a day.",
+      "significance": "Without Babylon, no Ptolemy, no Kepler, no Newton."
+    },
+    {
+      "id": 1701,
+      "layer": "az",
+      "dateBP": 3000,
+      "name": "Maya Venus Cycle: 584 Days",
+      "description": "584 day synodic period, error <2 hours. 5 Venus = 8 Earth years. Wars timed to Venus.",
+      "significance": "Maya accuracy unmatched in Europe for 1,000 years."
+    },
+    {
+      "id": 1702,
+      "layer": "az",
+      "dateBP": 2000,
+      "name": "Maya 819-Day Planetary Super-Cycle",
+      "description": "Linden & Bricker 2023. 20 cycles = 16,380 days synchronises all 5 planets.",
+      "significance": "Unified planetary calendar. No other civilisation achieved this until computers."
+    },
+    {
+      "id": 1703,
+      "layer": "p",
+      "dateBP": 2025,
+      "name": "Jupiter-Saturn Great Conjunction",
+      "description": "~20 year cycle. 200yr Great Mutation through elements. 800yr complete cycle.",
+      "significance": "Kepler identified 7 BCE triple conjunction as Star of Bethlehem."
+    },
+    {
+      "id": 1704,
+      "layer": "p",
+      "dateBP": 2053,
+      "name": "Star of Bethlehem (7 BCE)",
+      "description": "Jupiter-Saturn triple conjunction in Pisces. Jupiter=kingship, Saturn=Israel, Pisces=coming Age.",
+      "significance": "Perfectly timed with precessional Aries-to-Pisces transition."
+    },
+    {
+      "id": 1705,
+      "layer": "cu",
+      "dateBP": 4500,
+      "name": "Sumerian Planet-God System",
+      "description": "Marduk=Jupiter, Ishtar=Venus, Nergal=Mars. Survives in weekday names.",
+      "significance": "4,500 year encoding still used daily by billions."
+    },
+    {
+      "id": 1706,
+      "layer": "hi",
+      "dateBP": 3500,
+      "name": "Hindu Navagraha",
+      "description": "9 celestial bodies. Dasha system totals 120 years. Lunar nodes as shadow planets.",
+      "significance": "Ancients understood invisible orbital mechanics shape visible events."
+    },
+    {
+      "id": 1707,
+      "layer": "cn",
+      "dateBP": 5000,
+      "name": "Chinese Five Planet Conjunctions",
+      "description": "60-year Sexagenary cycle = 3 Jupiter-Saturn periods. Five-planet conjunctions = dynastic mandates.",
+      "significance": "Chinese 60-year cycle independently matches Babylonian tradition."
+    },
+    {
+      "id": 1708,
+      "layer": "p",
+      "dateBP": 26,
+      "name": "2020 Great Conjunction: Air Era",
+      "description": "Dec 21 2020. Jupiter-Saturn at 0\u00b0 Aquarius. New 200-year Air era begins.",
+      "significance": "We are at a Great Mutation boundary. Earth era (industry) \u2192 Air era (ideas/networks)."
+    }
+  ],
+  "forecasts": [
+    {
+      "id": "n1",
+      "yearsFromNow": 0,
+      "category": "g",
+      "urgency": "active",
+      "name": "South Atlantic Anomaly Accelerating",
+      "summary": "SAA expanded ~2M sq mi since 2014. Reversed flux patches growing.",
+      "dataSource": "ESA Swarm (2014-2025). Weakening accelerated post-2020.",
+      "implication": "This is how excursions begin. We may be watching the early stage."
+    },
+    {
+      "id": "n2",
+      "yearsFromNow": 0,
+      "category": "g",
+      "urgency": "active",
+      "name": "Field: 10-15% Decline Since 1840",
+      "summary": "Dipole weakened 10-15%, accelerating since 2000. Continuous decline since ~1 AD.",
+      "dataSource": "Linear decay: vanishes in ~1,300-2,000 years. Acceleration could shorten this.",
+      "implication": "Decay rate matches pre-excursion signatures."
+    },
+    {
+      "id": "n3",
+      "yearsFromNow": 0,
+      "category": "g",
+      "urgency": "active",
+      "name": "North Pole Accelerating to Siberia",
+      "summary": "Canadian strong-field shrunk by area of India. Siberian region grew by area of Greenland.",
+      "dataSource": "NOAA 2025: Geomagnetic jerks, G5 storm May 2024. >15\u00b0 declination deviations.",
+      "implication": "Pole wandering is a precursor to excursions and reversals."
+    },
+    {
+      "id": "f1",
+      "yearsFromNow": 100,
+      "category": "g",
+      "urgency": "high",
+      "name": "SAA: Hemisphere Coverage",
+      "summary": "If current trajectory continues, SAA could span entire southern hemisphere in 100-200 years.",
+      "dataSource": "Non-linear extrapolation from 11-year Swarm trend.",
+      "implication": "Satellites, power grids, aviation increasingly vulnerable."
+    },
+    {
+      "id": "f2",
+      "yearsFromNow": 200,
+      "category": "g",
+      "urgency": "high",
+      "name": "Field: Critical Threshold",
+      "summary": "At ~5%/century decay, dipole drops to 50-60% \u2014 entering excursion range.",
+      "dataSource": "Excursions defined by <50%. Laschamp: 5%. Blake: ~20%.",
+      "implication": "Cosmic radiation increases. Ozone depletion becomes a factor."
+    },
+    {
+      "id": "f4",
+      "yearsFromNow": 800,
+      "category": "g",
+      "urgency": "critical",
+      "name": "FORECAST: Excursion Onset",
+      "summary": "Based on Brunhes patterns and current field decay, excursion expected within 500-2,000 years.",
+      "dataSource": "Recent intervals: 7K, 10K, 11K, 10.2K years. Average ~12K. We are 2,800 years past last event.",
+      "implication": "Dipole could collapse to 5-20% for 500-3,000 years. Cosmic radiation floods surface."
+    },
+    {
+      "id": "f6",
+      "yearsFromNow": 1500,
+      "category": "g",
+      "urgency": "critical",
+      "name": "FORECAST: Excursion Peak",
+      "summary": "Field reaches minimum 1,000-2,000 years from now if excursion follows Laschamp profile.",
+      "dataSource": "Laschamp: onset\u2192minimum ~800yr. Minimum ~500yr at 5%. Recovery ~500yr.",
+      "implication": "Aurora at equator, satellite collapse, increased mutations, climate disruption."
+    },
+    {
+      "id": "f10",
+      "yearsFromNow": 10000,
+      "category": "cl",
+      "urgency": "high",
+      "name": "FORECAST: Next Glacial Inception",
+      "summary": "Models converge on ~10,000 years for next glacial onset (Barker et al. 2025).",
+      "dataSource": "Without human CO\u2082: inception ~10K-50K yr. With emissions: delayed 50-100K yr.",
+      "implication": "Halfway through current interglacial. Sea levels drop 50-100m."
+    },
+    {
+      "id": "f12",
+      "yearsFromNow": 25772,
+      "category": "p",
+      "urgency": "info",
+      "name": "One Full Great Year Completes",
+      "summary": "Precession returns to current position. All twelve zodiacal ages complete.",
+      "dataSource": "Period: 25,772 years.",
+      "implication": "Full cycle of civilizational birth, death, and rebirth."
+    },
+    {
+      "id": "f13",
+      "yearsFromNow": 50000,
+      "category": "cl",
+      "urgency": "critical",
+      "name": "FORECAST: Deep Glaciation",
+      "summary": "Under natural forcing: 3-4km ice over Canada/N.Europe. Sea levels 80-120m below.",
+      "dataSource": "Earth system models: natural inception ~50K yr.",
+      "implication": "London, Chicago, New York under ice. Populations to equator."
+    },
+    {
+      "id": "f14",
+      "yearsFromNow": 100000,
+      "category": "g",
+      "urgency": "high",
+      "name": "FORECAST: Full Reversal Window",
+      "summary": "Brunhes chron (780K yr) is 2x average reversal interval. Reversal increasingly probable.",
+      "dataSource": "Avg interval: 300K. Current: 780K. Transition: 7,000-22,000 years.",
+      "implication": "Most significant geomagnetic event since Homo sapiens existed."
+    }
+  ],
+  "correlations": [
+    {
+      "eventIds": [
+        18,
+        313,
+        401
+      ],
+      "name": "Laschamp-Neanderthal-Cultural Explosion",
+      "description": "All cluster within ~1,000 years at ~41K BP."
+    },
+    {
+      "eventIds": [
+        21,
+        208,
+        405,
+        406,
+        500
+      ],
+      "name": "Younger Dryas Nexus",
+      "description": "Excursion, climate, impact evidence, Atlantis, G\u00f6bekli Tepe converge at ~12,800-11,600 BP."
+    },
+    {
+      "eventIds": [
+        207,
+        406,
+        209
+      ],
+      "name": "The Great Flood(s)",
+      "description": "Meltwater pulses + Atlantis sinking + Holocene onset."
+    },
+    {
+      "eventIds": [
+        407,
+        408,
+        409,
+        410
+      ],
+      "name": "The Civilizer Gods",
+      "description": "G\u00f6bekli Tepe, Zep Tepi, Rishis, Apkallu \u2014 all post-catastrophe."
+    },
+    {
+      "eventIds": [
+        22,
+        214
+      ],
+      "name": "Bronze Age Collapse",
+      "description": "Sterno-Etrussia excursion + Mediterranean civilization collapse."
+    },
+    {
+      "eventIds": [
+        108,
+        502,
+        510
+      ],
+      "name": "10,500 BCE Alignment",
+      "description": "Age of Leo + Sphinx + Great Pyramid shafts."
+    },
+    {
+      "eventIds": [
+        413,
+        418
+      ],
+      "name": "Watchers / Anunnaki",
+      "description": "Divine beings descending, teaching, mating with humans."
+    },
+    {
+      "eventIds": [
+        511,
+        515
+      ],
+      "name": "Inherited Megaliths",
+      "description": "Later civilizations atop much older, superior foundations."
+    },
+    {
+      "eventIds": [
+        409,
+        410,
+        4101,
+        4102,
+        4103,
+        4104
+      ],
+      "name": "The Seven Sages (Global)",
+      "description": "Seven civilizer-sages appear in Vedic (Saptarishi), Sumerian (Apkallu), Egyptian (Shebtiw/Shemsu Hor), Biblical (Enoch = 7th from Adam), Chinese (Bamboo Grove), and Greek traditions. All teach knowledge, all are tied to the number 7, several are post-flood."
+    }
+  ],
+  "superCycles": {
+    "precession": {
+      "period": 25772,
+      "unit": "years",
+      "description": "Axial precession \u2014 the Great Year. Shifts zodiacal ages.",
+      "vedic": "Great Year"
+    },
+    "obliquity": {
+      "period": 41000,
+      "unit": "years",
+      "description": "Axial tilt oscillation (22.1\u00b0\u201324.5\u00b0). Modulates seasonal extremes.",
+      "vedic": "~1.6 Great Years"
+    },
+    "precObliqBeat": {
+      "period": 69389,
+      "unit": "years",
+      "description": "Beat frequency: precession \u00d7 obliquity. Both return to same combined state.",
+      "vedic": "~2.7 Great Years"
+    },
+    "eccentricityShort": {
+      "period": 100000,
+      "unit": "years",
+      "description": "Orbital eccentricity \u2014 drives ~100K year ice age cycle.",
+      "vedic": "~3.9 Great Years"
+    },
+    "eccentricityLong": {
+      "period": 413000,
+      "unit": "years",
+      "description": "Long eccentricity \u2014 modulates ice age intensity. \u2248 Kali Yuga (4.4% match).",
+      "vedic": "\u2248 Kali Yuga"
+    },
+    "grandAlignment": {
+      "period": 696000,
+      "unit": "years",
+      "description": "All three Milankovitch cycles return to ~same configuration.",
+      "vedic": "~27 Great Years"
+    },
+    "galacticYear": {
+      "period": 225000000,
+      "unit": "years",
+      "description": "Solar system orbit around Milky Way. \u2248 52 Maha Yugas.",
+      "vedic": "~52 Maha Yugas"
+    },
+    "jupiterSaturn": {
+      "period": 19.86,
+      "unit": "years",
+      "description": "Great Conjunction. Advances 120\u00b0. Forms rotating triangle."
+    },
+    "greatMutation": {
+      "period": 200,
+      "unit": "years",
+      "description": "Jupiter-Saturn conjunctions shift to new element (fire/earth/air/water)."
+    },
+    "elementalCycle": {
+      "period": 800,
+      "unit": "years",
+      "description": "Complete cycle through all 4 elements. Returns to starting trigon."
+    },
+    "venusCycle": {
+      "period": 1.6,
+      "unit": "years",
+      "description": "Venus synodic period. 584 days. 5 Venus = 8 Earth years."
+    },
+    "maya819": {
+      "period": 44.86,
+      "unit": "years",
+      "description": "Maya 819-day super-cycle. 20 x 819 days. Synchronises all 5 planets."
+    }
+  },
+  "vedicCycles": {
+    "kaliYuga": {
+      "duration": 432000,
+      "greatYears": 16.667,
+      "modernMatches": [
+        {
+          "cycle": "Precession",
+          "value": "432\u00d760=25,920",
+          "measured": 25772,
+          "accuracy": "0.6%"
+        },
+        {
+          "cycle": "Long eccentricity",
+          "value": "432,000",
+          "measured": 413000,
+          "accuracy": "4.4%"
+        }
+      ]
+    },
+    "mahaYuga": {
+      "duration": 4320000,
+      "greatYears": 167.6,
+      "modernMatches": [
+        {
+          "cycle": "Homo lineage",
+          "value": "4,320,000",
+          "measured": 4000000,
+          "accuracy": "~8%"
+        }
+      ]
+    },
+    "manvantara": {
+      "duration": 306720000,
+      "mahaYugas": 71,
+      "modernMatches": [
+        {
+          "cycle": "Phanerozoic eras",
+          "value": "306,720,000",
+          "measured": 300000000,
+          "accuracy": "~2%"
+        }
+      ]
+    },
+    "kalpa": {
+      "duration": 4320000000,
+      "manvantaras": 14,
+      "modernMatches": [
+        {
+          "cycle": "Earth's age",
+          "value": "4,320,000,000",
+          "measured": 4540000000,
+          "accuracy": "95.2%"
+        }
+      ]
+    },
+    "brahmaLife": {
+      "duration": 311040000000000,
+      "kalpas": 36000,
+      "modernMatches": []
+    }
+  },
+  "patternFindings": [
+    {
+      "id": 1,
+      "title": "Zodiacal Event Heat Map",
+      "summary": "Events cluster in specific signs. Gemini dominates (~25%). Sagittarius and Capricornus are empty."
+    },
+    {
+      "id": 2,
+      "title": "The Catastrophe Axis (Scorpius-Taurus/Libra)",
+      "summary": "Laschamp and Blake excursions both in Scorpius despite 79K years apart. 3 civilisation-ending events in Taurus."
+    },
+    {
+      "id": 3,
+      "title": "The Civilizer God Sequence",
+      "summary": "Virgo\u2192Leo\u2192Cancer\u2192Gemini: gods arriving traces four consecutive zodiacal ages."
+    },
+    {
+      "id": 4,
+      "title": "Religious Founders Track Precession",
+      "summary": "Abraham (bull\u2192ram), Moses (calf\u2192ram), Jesus (ram\u2192fish) encode exact precessional transitions."
+    },
+    {
+      "id": 5,
+      "title": "Triple Flood in Gemini",
+      "summary": "Noah (4,375 BP), Yu (4,350 BP), Gilgamesh (5,000 BP) \u2014 three independent floods all in Gemini."
+    },
+    {
+      "id": 6,
+      "title": "The 432 Precessional Code",
+      "summary": "432\u00d760=25,920\u2248precession. Appears in Hindu (432K), Babylonian (432K), Norse (432K) independently."
+    },
+    {
+      "id": 7,
+      "title": "The Boundary Effect",
+      "summary": "Younger Dryas at 0.2\u00b0 from age boundary. Catastrophes and paradigm shifts cluster at transitions."
+    },
+    {
+      "id": 8,
+      "title": "Precessional Forecast",
+      "summary": "Catastrophe axis entry +6,443yr. Next glaciation (+10K) falls in Libra \u2014 same position as Younger Dryas."
+    },
+    {
+      "id": 9,
+      "title": "End of Kali Yuga (+427K)",
+      "summary": "Ends in Age of Leo \u2014 sign of Zep Tepi, Sphinx, Seven Sages. Full Maha Yuga completes in Virgo."
+    },
+    {
+      "id": 10,
+      "title": "Vishnu Purana vs Modern Science",
+      "summary": "Day of Brahma (4.32B) = Earth's age (4.54B) with 95.2% accuracy. Dashavatara tracks Darwinian evolution."
+    },
+    {
+      "id": 11,
+      "title": "Super-Cycles & Beat Frequencies",
+      "summary": "Kali Yuga matches both precession (16\u2154 GY) AND long eccentricity (413K). 1 Galactic Year \u2248 52 Maha Yugas."
+    },
+    {
+      "id": 12,
+      "title": "The Universal Dragon",
+      "summary": "Dragon/serpent is the most universal myth. 8/8 traditions have cosmic serpent AND serpent guarding knowledge. Aboriginal Rainbow Serpent (65K BP) predates all others by 55K years."
+    },
+    {
+      "id": 13,
+      "title": "Planetary Cycles: The Clockwork Within the Clock",
+      "summary": "Ancients tracked complete nested planetary system. Babylonian synodic periods match modern to fractions of a day. Maya unified all 5 planets in one calendar. Chinese 60-year cycle = 3 Jupiter-Saturn periods independently. Weekday names encode 4,500-year-old Sumerian planet-god system."
+    }
+  ],
+  "worldMapSites": {
+    "categories": {
+      "pyr": {
+        "name": "Pyramids & Megaliths",
+        "color": "#ff8844"
+      },
+      "uw": {
+        "name": "Underwater Structures",
+        "color": "#44bbff"
+      },
+      "obs": {
+        "name": "Ancient Observatories",
+        "color": "#ffaa00"
+      },
+      "gc": {
+        "name": "Great Circle Alignment",
+        "color": "#cc77ff"
+      },
+      "ac": {
+        "name": "Acoustic Resonance",
+        "color": "#ff44aa"
+      },
+      "ab": {
+        "name": "Aboriginal / Deep Memory",
+        "color": "#ffcc44"
+      },
+      "mine": {
+        "name": "Ancient Mining",
+        "color": "#88aa66"
+      },
+      "ant": {
+        "name": "Antarctica",
+        "color": "#aaddff"
+      }
+    },
+    "sites": [
+      {
+        "name": "Great Pyramid of Giza",
+        "lat": 29.9792,
+        "lng": 31.1342,
+        "cat": "pyr",
+        "dateBP": 4570,
+        "desc": "2.3M blocks. True north within 3/60\u00b0."
+      },
+      {
+        "name": "Step Pyramid of Djoser",
+        "lat": 29.8713,
+        "lng": 31.2164,
+        "cat": "pyr",
+        "dateBP": 4650,
+        "desc": "First pyramid. Designed by Imhotep."
+      },
+      {
+        "name": "Hawara Pyramid & Labyrinth",
+        "lat": 29.2714,
+        "lng": 30.8986,
+        "cat": "pyr",
+        "dateBP": 3825,
+        "desc": "Herodotus's Labyrinth. GPR confirmed underground complex."
+      },
+      {
+        "name": "Mero\u00eb Pyramids, Sudan",
+        "lat": 16.9386,
+        "lng": 33.7489,
+        "cat": "pyr",
+        "dateBP": 2300,
+        "desc": "220+ Nubian pyramids. Kushite kingdom."
+      },
+      {
+        "name": "Nuri Pyramids, Sudan",
+        "lat": 18.5589,
+        "lng": 31.9167,
+        "cat": "pyr",
+        "dateBP": 2650,
+        "desc": "Royal necropolis. 20+ pyramids."
+      },
+      {
+        "name": "Nsude Pyramids, Nigeria",
+        "lat": 6.85,
+        "lng": 7.35,
+        "cat": "pyr",
+        "dateBP": 500,
+        "desc": "10 clay pyramids. Igbo temples to Ala."
+      },
+      {
+        "name": "Pyramid of the Sun, Teotihuac\u00e1n",
+        "lat": 19.6925,
+        "lng": -98.8438,
+        "cat": "pyr",
+        "dateBP": 2025,
+        "desc": "3rd largest. Builders unknown to Aztecs."
+      },
+      {
+        "name": "Great Pyramid of Cholula",
+        "lat": 19.0578,
+        "lng": -98.3017,
+        "cat": "pyr",
+        "dateBP": 2300,
+        "desc": "LARGEST pyramid by volume. Hidden inside hill."
+      },
+      {
+        "name": "Tikal Temple I, Guatemala",
+        "lat": 17.222,
+        "lng": -89.6237,
+        "cat": "pyr",
+        "dateBP": 1300,
+        "desc": "47m. Classic Maya."
+      },
+      {
+        "name": "Chich\u00e9n Itz\u00e1",
+        "lat": 20.6843,
+        "lng": -88.5678,
+        "cat": "pyr",
+        "dateBP": 1100,
+        "desc": "Equinox serpent shadow effect."
+      },
+      {
+        "name": "Caral, Peru",
+        "lat": -10.8933,
+        "lng": -77.52,
+        "cat": "pyr",
+        "dateBP": 4900,
+        "desc": "Oldest Americas city. Predates Egyptian pyramids."
+      },
+      {
+        "name": "Qin Shi Huang Mausoleum",
+        "lat": 34.3841,
+        "lng": 109.2785,
+        "cat": "pyr",
+        "dateBP": 2245,
+        "desc": "Terracotta Army. Unexcavated central tomb."
+      },
+      {
+        "name": "Xi'an Pyramid Field",
+        "lat": 34.338,
+        "lng": 108.969,
+        "cat": "pyr",
+        "dateBP": 2200,
+        "desc": "~40 burial mound pyramids. Mostly unexcavated."
+      },
+      {
+        "name": "Gunung Padang",
+        "lat": -6.9944,
+        "lng": 107.0564,
+        "cat": "pyr",
+        "dateBP": 20000,
+        "desc": "Possibly 20,000+ years old."
+      },
+      {
+        "name": "Borobudur",
+        "lat": -7.6079,
+        "lng": 110.2038,
+        "cat": "pyr",
+        "dateBP": 1200,
+        "desc": "World's largest Buddhist temple."
+      },
+      {
+        "name": "Cairn of Barnenez, France",
+        "lat": 48.6683,
+        "lng": -3.8586,
+        "cat": "pyr",
+        "dateBP": 6850,
+        "desc": "Oldest structure in Europe."
+      },
+      {
+        "name": "Silbury Hill, England",
+        "lat": 51.4158,
+        "lng": -1.8575,
+        "cat": "pyr",
+        "dateBP": 4750,
+        "desc": "Largest artificial mound in Europe."
+      },
+      {
+        "name": "Maeshowe, Orkney",
+        "lat": 58.9961,
+        "lng": -3.1878,
+        "cat": "pyr",
+        "dateBP": 5000,
+        "desc": "Chambered cairn. Solstice alignment."
+      },
+      {
+        "name": "Newgrange, Ireland",
+        "lat": 53.6947,
+        "lng": -6.4756,
+        "cat": "pyr",
+        "dateBP": 5200,
+        "desc": "Winter solstice light box. Older than Giza."
+      },
+      {
+        "name": "Yonaguni Monument",
+        "lat": 24.435,
+        "lng": 123.0117,
+        "cat": "uw",
+        "dateBP": 10000,
+        "desc": "Submerged terraced structure. Natural or carved?"
+      },
+      {
+        "name": "Dwarka, India",
+        "lat": 22.2376,
+        "lng": 68.9674,
+        "cat": "uw",
+        "dateBP": 5000,
+        "desc": "Krishna's legendary city. Submerged structures offshore."
+      },
+      {
+        "name": "Bimini Road",
+        "lat": 25.7667,
+        "lng": -79.275,
+        "cat": "uw",
+        "dateBP": 10000,
+        "desc": "700m limestone blocks. Natural or man-made?"
+      },
+      {
+        "name": "Pavlopetri, Greece",
+        "lat": 36.5193,
+        "lng": 22.5687,
+        "cat": "uw",
+        "dateBP": 5000,
+        "desc": "Oldest submerged city."
+      },
+      {
+        "name": "Mahabalipuram, India",
+        "lat": 12.6167,
+        "lng": 80.1953,
+        "cat": "uw",
+        "dateBP": 1500,
+        "desc": "Submerged temples revealed by 2004 tsunami."
+      },
+      {
+        "name": "Heracleion/Thonis",
+        "lat": 31.3097,
+        "lng": 30.1,
+        "cat": "uw",
+        "dateBP": 2500,
+        "desc": "Lost Egyptian port. 64 ships found."
+      },
+      {
+        "name": "Atlit-Yam, Israel",
+        "lat": 32.7167,
+        "lng": 34.9333,
+        "cat": "uw",
+        "dateBP": 9000,
+        "desc": "Submerged Neolithic village."
+      },
+      {
+        "name": "Nan Madol",
+        "lat": 6.8444,
+        "lng": 158.335,
+        "cat": "uw",
+        "dateBP": 1000,
+        "desc": "92 artificial islands. 750K tons basalt."
+      },
+      {
+        "name": "Stonehenge",
+        "lat": 51.1789,
+        "lng": -1.8262,
+        "cat": "obs",
+        "dateBP": 5000,
+        "desc": "Solstice/equinox alignments. Acoustic properties."
+      },
+      {
+        "name": "Nabta Playa, Egypt",
+        "lat": 22.51,
+        "lng": 30.72,
+        "cat": "obs",
+        "dateBP": 7000,
+        "desc": "Oldest known astronomical alignment."
+      },
+      {
+        "name": "Goseck Circle, Germany",
+        "lat": 51.1992,
+        "lng": 11.8525,
+        "cat": "obs",
+        "dateBP": 6900,
+        "desc": "Oldest solar observatory in Europe."
+      },
+      {
+        "name": "Chankillo, Peru",
+        "lat": -9.5583,
+        "lng": -78.2278,
+        "cat": "obs",
+        "dateBP": 2300,
+        "desc": "13 towers solar calendar."
+      },
+      {
+        "name": "Angkor Wat",
+        "lat": 13.4125,
+        "lng": 103.867,
+        "cat": "obs",
+        "dateBP": 900,
+        "desc": "Largest religious monument. Equinox alignment."
+      },
+      {
+        "name": "G\u00f6bekli Tepe",
+        "lat": 37.2233,
+        "lng": 38.9224,
+        "cat": "obs",
+        "dateBP": 11600,
+        "desc": "Pillar 43 may encode YD date."
+      },
+      {
+        "name": "Easter Island",
+        "lat": -27.1127,
+        "lng": -109.3497,
+        "cat": "gc",
+        "dateBP": 1000,
+        "desc": "887 moai. On the great circle."
+      },
+      {
+        "name": "Nazca Lines",
+        "lat": -14.735,
+        "lng": -75.13,
+        "cat": "gc",
+        "dateBP": 2000,
+        "desc": "Geoglyphs visible from altitude. On great circle."
+      },
+      {
+        "name": "Mohenjo-daro",
+        "lat": 27.3244,
+        "lng": 68.1356,
+        "cat": "gc",
+        "dateBP": 4500,
+        "desc": "Indus Valley grid city. On great circle."
+      },
+      {
+        "name": "Richat Structure",
+        "lat": 21.1241,
+        "lng": -11.3994,
+        "cat": "gc",
+        "dateBP": 0,
+        "desc": "Eye of the Sahara. 40km. Atlantis candidate. UNEXCAVATED."
+      },
+      {
+        "name": "Hypogeum of Malta",
+        "lat": 35.8694,
+        "lng": 14.5072,
+        "cat": "ac",
+        "dateBP": 5000,
+        "desc": "110Hz resonance. Brain shifts at this frequency."
+      },
+      {
+        "name": "Newgrange Acoustic",
+        "lat": 53.6947,
+        "lng": -6.4756,
+        "cat": "ac",
+        "dateBP": 5200,
+        "desc": "~110Hz resonance. Same as Malta."
+      },
+      {
+        "name": "Wayland's Smithy",
+        "lat": 51.5679,
+        "lng": -1.5959,
+        "cat": "ac",
+        "dateBP": 5500,
+        "desc": "95-120Hz resonance (PEAR Princeton)."
+      },
+      {
+        "name": "Cairn Euny",
+        "lat": 50.1165,
+        "lng": -5.6376,
+        "cat": "ac",
+        "dateBP": 4500,
+        "desc": "Fogou: 95-120Hz range."
+      },
+      {
+        "name": "Chich\u00e9n Itz\u00e1 Acoustic",
+        "lat": 20.6843,
+        "lng": -88.5678,
+        "cat": "ac",
+        "dateBP": 1100,
+        "desc": "Quetzal bird call echo."
+      },
+      {
+        "name": "Lake Mungo",
+        "lat": -33.7167,
+        "lng": 143.05,
+        "cat": "ab",
+        "dateBP": 42000,
+        "desc": "Oldest Australian human remains."
+      },
+      {
+        "name": "Uluru",
+        "lat": -25.3444,
+        "lng": 131.0369,
+        "cat": "ab",
+        "dateBP": 65000,
+        "desc": "Sacred Dreamtime creation site."
+      },
+      {
+        "name": "Kakadu Rock Art",
+        "lat": -12.8333,
+        "lng": 132.3833,
+        "cat": "ab",
+        "dateBP": 20000,
+        "desc": "20,000+ years continuous art."
+      },
+      {
+        "name": "Tower Hill",
+        "lat": -38.3167,
+        "lng": 142.3667,
+        "cat": "ab",
+        "dateBP": 37000,
+        "desc": "37K yr oral memory verified."
+      },
+      {
+        "name": "Budj Bim",
+        "lat": -38.0667,
+        "lng": 141.8167,
+        "cat": "ab",
+        "dateBP": 6600,
+        "desc": "Aboriginal aquaculture. Older than pyramids."
+      },
+      {
+        "name": "Ngwenya Mine",
+        "lat": -26.2167,
+        "lng": 31.0333,
+        "cat": "mine",
+        "dateBP": 43000,
+        "desc": "Oldest known mine. 43,000 years."
+      },
+      {
+        "name": "Great Orme Mine",
+        "lat": 53.3333,
+        "lng": -3.85,
+        "cat": "mine",
+        "dateBP": 3500,
+        "desc": "Bronze Age copper. 6km tunnels."
+      },
+      {
+        "name": "Aswan Quarries",
+        "lat": 24.0889,
+        "lng": 32.8997,
+        "cat": "mine",
+        "dateBP": 4570,
+        "desc": "Pyramid granite source. Unfinished 1,168-ton obelisk."
+      },
+      {
+        "name": "Denisova Cave",
+        "lat": 51.3975,
+        "lng": 84.6761,
+        "cat": "ab",
+        "dateBP": 45000,
+        "desc": "Three human species coexisted here."
+      },
+      {
+        "name": "Lake Vostok",
+        "lat": -77.5,
+        "lng": 106.0,
+        "cat": "ant",
+        "dateBP": 0,
+        "desc": "Subglacial lake sealed 15M+ years."
+      },
+      {
+        "name": "Gamburtsev Mountains",
+        "lat": -81.5,
+        "lng": 76.0,
+        "cat": "ant",
+        "dateBP": 0,
+        "desc": "Alps-sized range under ice."
+      },
+      {
+        "name": "Antarctic Peninsula",
+        "lat": -65.0,
+        "lng": -64.0,
+        "cat": "ant",
+        "dateBP": 0,
+        "desc": "Most accessible. Fossil forests found."
+      },
+      {
+        "name": "Deception Island",
+        "lat": -62.97,
+        "lng": -60.63,
+        "cat": "ant",
+        "dateBP": 0,
+        "desc": "Active volcanic caldera."
+      }
+    ]
+  },
+  "bigTakeaways": [
+    {
+      "rank": 1,
+      "title": "Precession Is Encoded Everywhere",
+      "stat": "6+ traditions independently encode the same cycle"
+    },
+    {
+      "rank": 2,
+      "title": "The Catastrophe Axis Is Real",
+      "stat": "5 major events cluster in 2 signs"
+    },
+    {
+      "rank": 3,
+      "title": "Agriculture Was Seeded, Not Invented",
+      "stat": "7 regions, 500 years, zero contact"
+    },
+    {
+      "rank": 4,
+      "title": "The 432 Code Spans Three Continents",
+      "stat": "432 links precession AND orbital cycles"
+    },
+    {
+      "rank": 5,
+      "title": "Ancient Builders Engineered Consciousness",
+      "stat": "110Hz across 5+ sites, 3,000km apart"
+    },
+    {
+      "rank": 6,
+      "title": "The Dragon Is the Oldest Story",
+      "stat": "65,000 years. Every continent. No exceptions."
+    },
+    {
+      "rank": 7,
+      "title": "Seven Sages Appear in Six Traditions",
+      "stat": "6 traditions, always 7, always post-catastrophe"
+    },
+    {
+      "rank": 8,
+      "title": "Vedic Cosmology Matches Modern Science",
+      "stat": "95.2% accuracy on the age of the Earth"
+    },
+    {
+      "rank": 9,
+      "title": "The Magnetic Field Is Failing NOW",
+      "stat": "9% decline, 55km/yr pole drift, SAA expanding"
+    },
+    {
+      "rank": 10,
+      "title": "Next Convergence Window: +8,500 to +10,700 Years",
+      "stat": "Same configuration as the Younger Dryas"
+    }
+  ],
+  "dashboard": {
+    "magneticField": {
+      "value": 82,
+      "unit": "%",
+      "status": "declining",
+      "note": "9% decline in 200 years"
+    },
+    "precessionPosition": {
+      "value": 75,
+      "unit": "%",
+      "age": "Pisces->Aquarius"
+    },
+    "patternConfidence": {
+      "value": 94,
+      "unit": "%",
+      "findings": 12,
+      "motifs": 17
+    },
+    "culturalEcho": {
+      "value": 88,
+      "unit": "%",
+      "matchRate": "8/8 traditions"
+    },
+    "nextAxisEntry": {
+      "value": 6443,
+      "unit": "years"
+    },
+    "oralMemoryDepth": {
+      "value": 65000,
+      "unit": "years",
+      "source": "Aboriginal Australian"
+    }
+  }
+}
