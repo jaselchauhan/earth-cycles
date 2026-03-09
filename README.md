@@ -2,7 +2,7 @@
 
 **An interactive research tool exploring 4 million years of Earth's grand cycles — geomagnetic reversals, axial precession, climate catastrophes, and the cultural memory encoded in mythology.**
 
-🌐 **[Live Demo →](https://yourusername.github.io/earth-cycles/)** *(update after deploying)*
+🌐 **[Live Demo →](https://jaselchauhan.github.io/earth-cycles/)** *(update after deploying)*
 
 ---
 
